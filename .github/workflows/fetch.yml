@@ -1,0 +1,41 @@
+# ============================================================
+# fetch.yml — GitHub Actions 中继 workflow (P2)
+# 部署位置: 你的 public repo 的 .github/workflows/fetch.yml
+# 通过 Web UI: repo -> Add file -> Create new file -> 路径填
+#   .github/workflows/fetch.yml -> 粘贴本文件 -> Commit
+# 说明: 每次运行把抓取结果写入 results/latest/ 并自动 commit,
+#       客户端经 raw.githubusercontent.com 匿名下载(无速率墙)。
+# ============================================================
+name: relay-fetch
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: '目标 URL'
+        required: true
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch target
+        run: |
+          mkdir -p results/latest
+          curl -sSL --compressed --max-time 120 --max-filesize 20000000 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" \
+            -D results/latest/headers.txt \
+            -o results/latest/body.bin \
+            "${{ github.event.inputs.url }}"
+          echo "$?" > results/latest/curl_exit.txt
+          STATUS_LINE=$(head -1 results/latest/headers.txt | tr -d '\r')
+          jq -n --arg u "${{ github.event.inputs.url }}" --arg s "$STATUS_LINE" \
+            '{url: $u, status: $s, ts: (now | floor)}' > results/latest/meta.json
+      - name: Commit result
+        run: |
+          git config user.name "relay-bot"
+          git config user.email "relay-bot@users.noreply.github.com"
+          git add -A results/latest
+          git commit -m "relay: ${{ github.event.inputs.url }}" || echo "no changes"
+          git push
