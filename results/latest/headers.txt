@@ -1,21 +1,18 @@
-HTTP/2 404 
-server: nginx
-date: Sat, 05 Dec 2026 09:16:43 GMT
-content-type: text/html
-server-timing: captures_list;dur=0.613798, exclusion.robots;dur=0.062328, exclusion.robots.policy;dur=0.048054, esindex;dur=0.010466, cdx.remote;dur=8.983918, LoadShardBlock;dur=154.289968, PetaboxLoader3.datanode;dur=64.168789, PetaboxLoader3.resolve;dur=15.293038
-x-app-server: wwwb-app54-dc6
-x-ts: 404
-x-tr: 183
-server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
-set-cookie: wb-p-SERVER=wwwb-app54; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-content-encoding: gzip
+HTTP/2 200 
+date: Sat, 05 Dec 2026 09:17:04 GMT
+content-type: text/plain; charset=utf-8
+vary: *
+x-usage-tokens: 52
+x-ratelimit-limit: 20, 20;w=60
+x-ratelimit-remaining: 19
+server: cloudflare
+traceparent: 00-6c5cd6b05374944e0c003ac32ff6f321-07453ea7e121bd81-00
+x-cloud-trace-context: 6c5cd6b05374944e0c003ac32ff6f321/523893822416076161
+via: 1.1 google
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iX6iFYxJds7OJXUzwAasYrZDCsLas9QkO3ggP1FSFTZie1wXcNT7AiIWv2Tb7ZGWhfUP5WqeNRF4Q3GHaLmo%2Fpm%2FGpL0N7ft%2FAPVDwP6wIj6dFYk7RL%2Fs4ejiA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: br
+cf-ray: a651f48d88f44cbe-MSP
 
