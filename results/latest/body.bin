@@ -1,1 +1,103 @@
-<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-bhqv8LX3FhJBcgrYMEGtcA&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="bhqv8LX3FhJBcgrYMEGtcA">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CuKDVegC4QcforSJVHfZkVFJSmZpVtW4mjBo4ryXMhm6TVU7WDmIVsAbkARiz__XoCZbq1XGuBDgENdrLdy_JP2b8HqaaPgRp4Y4nT3Hu0YhExGmZXAGJKbZ59qD49o_',cITimeS: '1796462186',cN: 'bhqv8LX3FhJBcgrYMEGtcA',cRay: 'a651f3bc7c66c979',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/p/a13b8b1ae8da?__cf_chl_tk=Cqt3MZlqMt8xE-cdsH7LWItwPW2VSBJqbFaZQDKKAKhLeO--V36i1DA4NLH_mXdjpnK1RCcAza5BSmXJJ59NIGv9USlSJnSTm5N7smZe2zXGCiEnWsOUU6jFE2yzsmV9OzlXhoSNK5CkE7i5l5TSQJq2vt5HkyI3",cvId: '3',cZone: 'medium.com',fa:"/p/a13b8b1ae8da?__cf_chl_f_tk=Cqt3MZlqMt8xE-cdsH7LWItwPW2VSBJqbFaZQDKKAKhLeO--V36i1DA4NLH_mXdjpnK1RCcAza5BSmXJJ59NIGv9USlSJnSTm5N7smZe2zXGCiEnWsOUU6jFE2yzsmV9OzlXhoSNK5CkE7i5l5TSQJq2vt5HkyI3",md: 'CsRo4kdpBV6HCkphD2pFSog1jgalDpstgswcXxU6jlRB_9G4X7jSLLPposdu_3Z_YDMn_8MRpEZ5Y9NY1F3zC5JPvxutqBDIAORYpsGCKYqsSLvSS6HpKD_7t0GRELtGqlw_3KRhEDdERF6vRKvoM-pDPPdwU_cIAEJqpFC7AztVbZ8RiHhrm4wq7EgigEapmXbeEwQZtNVSXacNP5eOSaToE5yjnT7qBSynIxPVLrtebGwfEEx_9tXGaXVdFU2qIsS-imrn3560tySK-gfDlRXzFhrZiWD_lur2Vykqjq6PG25l3SUz0-_gvfaJ3ItYGO42GJ0eM6V1pVkRK-uTKWL59Y8SFlm8bMLlrGO-mvLRsshVTvRN0uH2nMlDJOiZbKfx8G0zRDhrKMJSWtddqxJqmcaWMmRqdtGo25koSBjWOhkj0ZWFw37H6-ZquqV_HB4P6R-8SHNuQAMCvb0kT_nusYi8gZlBdbXWyQegUvZXwUtu-XIORlcVls2FN9DLWQsWWO12cW5QuG3fVhPpTPC9on68FHRMpY5qA6NEhbhbOnIiCYZ_E_rq6hpLrfMT--5uEnNXVar3ypSffTZGAh52kA_ZMRJFmv_WUFIZdDjn7GTA4WGu25Um_7L3slU',mdrd: 'CkPO7S5jhcg2UVFaLc1Vct_C-9LDIi5-mZDCwm3Cndp9hAmBZTFRWAk2G20Yqbu3ORvrjFgDnKhPc3WU1PLWcohHIYCCkg0GyXi1Y5YlxCKKcMc45W9lQ-u6_HdkYjGWNpG413NScsAWmbUkAEfjgtK8OEZAIY3_nHO6AoXrinx8LJ0cvsa_xYo_yvSQuTgqQXulDyXI8uhOuqcf4xE_AhXAcxO-RzhLYqtpda6kUo6pvg_8GMcwp346rBjObMMr_HGEQp1ybchSc4EiH8YNAea2Xb9ulhn5WcMMyc-pIOL8vM4SvZyEZnbMAwLg0rkE5FEdQKTQrk-upEp5kIRiHHgwpw7NVh4pkARA2L8e8pL6uL85tX6XXAUpLd0Ay-EB3q26fHPuYw',};var a = document.createElement('script');a.nonce = 'bhqv8LX3FhJBcgrYMEGtcA';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a651f3bc7c66c979';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/p/a13b8b1ae8da?__cf_chl_rt_tk=Cqt3MZlqMt8xE-cdsH7LWItwPW2VSBJqbFaZQDKKAKhLeO--V36i1DA4NLH_mXdjpnK1RCcAza5BSmXJJ59NIGv9USlSJnSTm5N7smZe2zXGCiEnWsOUU6jFE2yzsmV9OzlXhoSNK5CkE7i5l5TSQJq2vt5HkyI3"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Wayback Machine</title>
+    <script>
+    /*
+    @licstart  The following is the entire license notice for the JavaScript code in this page.
+
+    Copyright (C) 2020 Internet Archive
+
+    The JavaScript code in this page is free software: you can
+    redistribute it and/or modify it under the terms of the GNU Affero
+    General Public License as published by the Free Software
+    Foundation, either version 3 of the License, or (at your option)
+    any later version.  The code is distributed WITHOUT ANY WARRANTY;
+    without even the implied warranty of MERCHANTABILITY or FITNESS
+    FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.
+
+    As additional permission under GNU AGPL version 3 section 7, you
+    may distribute non-source (e.g., minimized or compacted) forms of
+    that code without the copy of the GNU AGPL normally required by
+    section 4, provided you include this license notice and a URL
+    through which recipients can access the Corresponding Source.
+
+    @licend  The above is the entire license notice for the JavaScript code in this page.
+    */
+    </script>    <script type="text/javascript">
+      window.webComponentLoaderConfig = {
+      baseUrl: 'https://archive.org',
+      version: '29e56e87'
+      }
+    </script>
+    <!-- is_embedded: True; context: <wayback.replay.core.ReplayContext object at 0x7f8aa4fdc470> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/styles.css?v=Zb1uSJFF" />
+    <script type="text/javascript" src="https://web-static.archive.org/_static/js/ui.js?v=7LYlZ-C2" charset="utf-8"></script>
+    <base target="_top">
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/web.css">
+<script type="text/javascript">
+if (window!=window.top) {
+  $(document).ready(function(){ document.body.classList.add('wb_embedded') });
+}
+</script>
+  </head>
+  <body class="navia wb_embedded">
+  <div class="container">
+    <div class="row" style="margin-top: 30px">
+      <div class="col-md-4 col-sm-4 col-xs-4 text-right">
+	<div id="donation-link" class="web_message">
+  <a href="http://archive.org/donate/?origin=wbwww-CalndrDonateButton" data-event-click-tracking="Wayback|DonateButton" class="beta_button">DONATE</a>
+</div>
+
+      </div>
+      <div class="col-md-4 col-sm-4 col-xs-4 text-center">
+	<div class="search-toolbar-logo-container">
+	  <a href="/"><div class="search-toolbar-logo" alt="logo: Internet Archive's Wayback Machine"></div></a>
+	</div>
+      </div>
+    </div>
+    <div id="errorBorder">
+      <div id="positionHome">
+	<div id="searchHome">
+	  <form name="form1" method="get" action="/web/submit">
+      <input class="form-control" type="text" name="url" value="https://medium.com/p/a13b8b1ae8da" size="40" onfocus="javascript:this.focus();this.select();" >
+	    <button class="btn btn-default" type="submit" name="type" value="replay">Latest</button>
+	    <button class="btn btn-default" type="submit" name="type" value="urlquery">Show All</button>
+	  </form>
+	</div>
+<div id="error">
+    <div class="error-text">The Wayback Machine has not archived that URL.</div>
+    <div class="error-help error-help-proceed">
+      <p>Click here to search for all archived pages under
+        <a href="https://web.archive.org/web/*/https://medium.com/p/*">https://medium.com/p/</a>.
+      </p>
+    </div></div>
+      </div>
+    </div>
+  </div>
+    <noscript>
+      <div class="no-script-message">
+        The Wayback Machine requires your browser to support JavaScript, please email <a href="mailto:info@archive.org">info@archive.org</a><br/>if you have any questions about this.
+      </div>
+    </noscript>
+    <footer>
+      <div id="footerHome">
+        <p>
+          The Wayback Machine is an initiative of the
+          <a href="//archive.org/">Internet Archive</a>,
+          a 501(c)(3) non-profit, building a digital library of
+          Internet sites and other cultural artifacts in digital form.
+          <br/>Other <a href="//archive.org/projects/">projects</a> include
+          <a href="https://openlibrary.org/">Open Library</a> &amp;
+          <a href="https://archive-it.org">archive-it.org</a>.
+        </p>
+        <p>
+          Your use of the Wayback Machine is subject to the Internet Archive's
+          <a href="//archive.org/about/terms.php">Terms of Use</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
