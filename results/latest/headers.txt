@@ -1,71 +1,16 @@
-HTTP/2 302 
-server: nginx
-date: Sat, 05 Dec 2026 09:19:33 GMT
-content-type: text/plain; charset=utf-8
-content-length: 0
-x-archive-redirect-reason: found capture at 20261203120224
-location: https://web.archive.org/web/20261203120224/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da
-server-timing: captures_list;dur=0.447710, exclusion.robots;dur=0.073725, exclusion.robots.policy;dur=0.064692, esindex;dur=0.007176, cdx.remote;dur=4.277474, LoadShardBlock;dur=121.708359, PetaboxLoader3.datanode;dur=64.650490, PetaboxLoader3.resolve;dur=23.701318
-x-app-server: wwwb-app265-dc8
-x-ts: 302
-x-tr: 144
-server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
-set-cookie: wb-p-SERVER=wwwb-app265; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-
-HTTP/2 200 
-server: nginx
-date: Sat, 05 Dec 2026 09:19:34 GMT
-content-type: text/html; charset=utf-8
-x-archive-orig-date: Thu, 03 Dec 2026 12:02:25 GMT
-x-archive-orig-transfer-encoding: chunked
-x-archive-orig-connection: close
-x-archive-orig-cf-ray: a6426c156f08cff5-SJC
-x-archive-orig-cf-cache-status: DYNAMIC
-x-archive-orig-cache-control: no-cache, no-store, max-age=0, must-revalidate
-x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
-x-archive-orig-server-timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=1470
-x-archive-orig-server: cloudflare
-x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-archive-orig-vary: Accept-Encoding
-x-archive-orig-x-content-type-options: nosniff
-x-archive-orig-content-security-policy: frame-ancestors 'self' https://medium.com
-x-archive-orig-medium-fulfilled-by: edgy/8.17.2, valencia/main-20261202-194057-fad0b81142, lite/main-20261203-091355-6e8e3a2581, rito/main-20261202-203947-73b4869d35, tutu/main-20261202-080912-0061ff35c7
-x-archive-orig-x-envoy-upstream-service-time: 1397
-x-archive-orig-x-powered-by: Express
-x-archive-orig-x-request-received-at: 1796299344323
-x-archive-orig-alt-svc: h3=":443"; ma=86400
-x-archive-guessed-content-type: text/html
-x-archive-guessed-charset: utf-8
-x-archive-orig-content-encoding: gzip
-memento-datetime: Thu, 03 Dec 2026 12:02:24 GMT
-link: <https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="original", <https://web.archive.org/web/timemap/link/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="timegate"
-content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
-x-archive-src: TCPK-20261203113855-crawl920/TCPK-20261203120030-00001.warc.gz
-server-timing: captures_list;dur=0.476284, exclusion.robots;dur=0.077715, exclusion.robots.policy;dur=0.065164, esindex;dur=0.008843, cdx.remote;dur=3.904242, LoadShardBlock;dur=94.127232, PetaboxLoader3.datanode;dur=76.338758, PetaboxLoader3.resolve;dur=109.943641, load_resource;dur=109.499307
-x-app-server: wwwb-app220-dc8
-x-ts: 200
-x-tr: 316
-server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
-set-cookie: wb-p-SERVER=wwwb-app220; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-content-encoding: gzip
+HTTP/1.1 200 OK
+Server: nginx/1.26.3
+Date: Sat, 05 Dec 2026 09:20:14 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+last-modified: Thu, 03 Dec 2026 22:58:12 GMT
+vary: Accept-Encoding
+content-security-policy: report-uri https://archive.org/services/csp-report; base-uri 'self'; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data: blob:; worker-src 'self' blob:; script-src https://archive.org/offshoot_assets/ https://*.archive.org/offshoot_assets/ https://offshoot.prod.archive.org/offshoot_assets/ https://archive.org/includes/ https://*.archive.org/includes/ https://offshoot.prod.archive.org/includes/ https://archive.org/components/ https://*.archive.org/components/ https://offshoot.prod.archive.org/components/ https://archive.org/v/ https://offshoot.prod.archive.org/v/ https://offshoot.prod.archive.org/upload/app/ https://av.archive.org/ https://av.archive.org/js/ https://av.prod.archive.org/js/ https://av.dev.archive.org/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://apollo.archive.org/ https://auth.bookshare.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://offshoot.prod.archive.org/services/emularity/ 'wasm-unsafe-eval' https://apis.google.com/ https://accounts.google.com/ https://accounts.google.com/gsi/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://*.zdassets.com/ https://*.zendesk.com/; style-src 'unsafe-inline' https://archive.org/ https://*.archive.org/ https://offshoot.prod.archive.org/ https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/;
+Strict-Transport-Security: max-age=15724800
+Onion-Location: https://archivep75mbjunhxc6x4j5mwjmomyxb573v42baldlqu56ruil2oiad.onion/
+Expires: Sat, 05 Dec 2026 09:35:14 GMT
+Cache-Control: max-age=900
+Referrer-Policy: no-referrer-when-downgrade
+Content-Encoding: gzip
 
