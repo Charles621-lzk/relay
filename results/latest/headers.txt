@@ -1,71 +1,18 @@
-HTTP/2 302 
-server: nginx
-date: Sat, 05 Dec 2026 09:17:51 GMT
-content-type: text/plain; charset=utf-8
-content-length: 0
-x-archive-redirect-reason: found capture at 20261203120224
-location: https://web.archive.org/web/20261203120224/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da
-server-timing: captures_list;dur=0.500958, exclusion.robots;dur=0.080436, exclusion.robots.policy;dur=0.072600, esindex;dur=0.007034, cdx.remote;dur=4.739400, LoadShardBlock;dur=209.365070, PetaboxLoader3.resolve;dur=122.824453, PetaboxLoader3.datanode;dur=59.513349
-x-app-server: wwwb-app266-dc8
-x-ts: 302
-x-tr: 231
-server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
-set-cookie: wb-p-SERVER=wwwb-app266; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-
 HTTP/2 200 
-server: nginx
-date: Sat, 05 Dec 2026 09:17:51 GMT
-content-type: text/html; charset=utf-8
-x-archive-orig-date: Thu, 03 Dec 2026 12:02:25 GMT
-x-archive-orig-transfer-encoding: chunked
-x-archive-orig-connection: close
-x-archive-orig-cf-ray: a6426c156f08cff5-SJC
-x-archive-orig-cf-cache-status: DYNAMIC
-x-archive-orig-cache-control: no-cache, no-store, max-age=0, must-revalidate
-x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
-x-archive-orig-server-timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=1470
-x-archive-orig-server: cloudflare
-x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-archive-orig-vary: Accept-Encoding
-x-archive-orig-x-content-type-options: nosniff
-x-archive-orig-content-security-policy: frame-ancestors 'self' https://medium.com
-x-archive-orig-medium-fulfilled-by: edgy/8.17.2, valencia/main-20261202-194057-fad0b81142, lite/main-20261203-091355-6e8e3a2581, rito/main-20261202-203947-73b4869d35, tutu/main-20261202-080912-0061ff35c7
-x-archive-orig-x-envoy-upstream-service-time: 1397
-x-archive-orig-x-powered-by: Express
-x-archive-orig-x-request-received-at: 1796299344323
-x-archive-orig-alt-svc: h3=":443"; ma=86400
-x-archive-guessed-content-type: text/html
-x-archive-guessed-charset: utf-8
-x-archive-orig-content-encoding: gzip
-memento-datetime: Thu, 03 Dec 2026 12:02:24 GMT
-link: <https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="original", <https://web.archive.org/web/timemap/link/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da>; rel="timegate"
-content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
-x-archive-src: TCPK-20261203113855-crawl920/TCPK-20261203120030-00001.warc.gz
-server-timing: captures_list;dur=0.372786, exclusion.robots;dur=0.066845, exclusion.robots.policy;dur=0.058673, esindex;dur=0.007230, cdx.remote;dur=4.850520, LoadShardBlock;dur=76.718440, PetaboxLoader3.datanode;dur=57.253214, PetaboxLoader3.resolve;dur=55.160782, load_resource;dur=93.067969
-x-app-server: wwwb-app218-dc8
-x-ts: 200
-x-tr: 280
-server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
-set-cookie: wb-p-SERVER=wwwb-app218; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-content-encoding: gzip
+date: Sat, 05 Dec 2026 09:18:10 GMT
+content-type: text/plain; charset=utf-8
+vary: *
+x-usage-tokens: 6
+x-ratelimit-limit: 20, 20;w=60
+x-ratelimit-remaining: 19
+server: cloudflare
+x-cloud-trace-context: 09869922f2406106009b2c5c91b8693f/8563788745106637857
+traceparent: 00-09869922f2406106009b2c5c91b8693f-76d8b07da391c421-00
+via: 1.1 google
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WQDKHQkLwiLnUrvmduShvADF6pXJhF5lvwJrVYFEnlT8dbHtJntPSaU6KYC3YwUmNkhHWWdMgy0rkM5c4H84wJw6zwhbcYF3JMLBfMbsvK4AGoMcJ77PLiz88Q%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: br
+cf-ray: a651f63ff85d49ec-SJC
 
