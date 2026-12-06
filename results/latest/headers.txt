@@ -1,78 +1,21 @@
-HTTP/2 302 
-server: nginx
-date: Sun, 06 Dec 2026 12:27:21 GMT
-content-type: text/plain; charset=utf-8
-content-length: 0
-x-archive-redirect-reason: found capture at 20250709223703
-location: https://web.archive.org/web/20250709223703/https://pypi.org/simple/greenlet/
-server-timing: captures_list;dur=0.547380, exclusion.robots;dur=0.040824, exclusion.robots.policy;dur=0.028637, esindex;dur=0.010799, cdx.remote;dur=14.898256, LoadShardBlock;dur=321.727388, PetaboxLoader3.datanode;dur=190.539167
-x-app-server: wwwb-app266-dc8
-x-ts: 302
-x-tr: 361
-server-timing: TR;dur=0,Tw;dur=1162,Tc;dur=5
-set-cookie: wb-p-SERVER=wwwb-app266; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-
 HTTP/2 200 
-server: nginx
-date: Sun, 06 Dec 2026 12:27:23 GMT
-content-type: text/html
-x-archive-orig-connection: close
-x-archive-orig-content-length: 212235
-x-archive-orig-cache-control: max-age=600, public
-x-archive-orig-referrer-policy: origin-when-cross-origin
-x-archive-orig-content-security-policy: default-src 'none'; sandbox allow-top-navigation
-x-archive-orig-access-control-allow-origin: *
-x-archive-orig-x-pypi-last-serial: 29460663
-x-archive-orig-access-control-expose-headers: X-PyPI-Last-Serial
-x-archive-orig-access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
-x-archive-orig-etag: "7Fc7Mx5Wny8BuJBICSBtCQ"
-x-archive-orig-access-control-max-age: 86400
-x-archive-orig-access-control-allow-methods: GET
-x-archive-orig-accept-ranges: bytes
-x-archive-orig-date: Wed, 09 Jul 2025 22:37:03 GMT
-x-archive-orig-x-served-by: cache-iad-kcgs7200080-IAD, cache-iad-kcgs7200080-IAD, cache-sjc10021-SJC
-x-archive-orig-x-cache: MISS, HIT, HIT
-x-archive-orig-x-cache-hits: 0, 339, 1
-x-archive-orig-x-timer: S1752100624.747592,VS0,VE5
-x-archive-orig-vary: Accept-Encoding, Accept
-x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-archive-orig-x-frame-options: deny
-x-archive-orig-x-xss-protection: 1; mode=block
-x-archive-orig-x-content-type-options: nosniff
-x-archive-orig-x-permitted-cross-domain-policies: none
-x-archive-orig-permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
-x-archive-guessed-content-type: text/html
-x-archive-guessed-charset: utf-8
-x-archive-orig-content-encoding: gzip
-memento-datetime: Wed, 09 Jul 2025 22:37:03 GMT
-link: <https://pypi.org/simple/greenlet/>; rel="original", <https://web.archive.org/web/timemap/link/https://pypi.org/simple/greenlet/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://pypi.org/simple/greenlet/>; rel="timegate"
-content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
-x-archive-src: REDDIT-20250709222300-crawl903/REDDIT-20250709223357-00143.warc.gz
-server-timing: captures_list;dur=0.517475, exclusion.robots;dur=0.040912, exclusion.robots.policy;dur=0.027349, esindex;dur=0.009622, cdx.remote;dur=12.902801, LoadShardBlock;dur=389.481898, PetaboxLoader3.datanode;dur=183.900465, load_resource;dur=163.410779, PetaboxLoader3.resolve;dur=59.325276
-x-app-server: wwwb-app219-dc8
-x-ts: 200
-x-tr: 1007
-server-timing: TR;dur=0,Tw;dur=1092,Tc;dur=8
-set-cookie: wb-p-SERVER=wwwb-app219; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-content-encoding: gzip
+date: Sun, 06 Dec 2026 12:27:51 GMT
+content-type: text/plain; charset=utf-8
+content-length: 260317
+vary: *
+x-usage-tokens: 455216
+x-ratelimit-limit: 20, 20;w=60
+x-ratelimit-remaining: 19
+content-encoding: br
+x-decompressed-content-length: 909202
+cache-control: no-transform
+server: cloudflare
+traceparent: 00-73fbf700e88c743bbf26dcf9bf107d50-b3ff60302a43217c-00
+x-cloud-trace-context: 73fbf700e88c743bbf26dcf9bf107d50/12970191211834057084
+via: 1.1 google
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2Bk8wHlMOX7FvqZ0l480dXW9RedsvIHE5iiWcztNKjeRQIQsX5Skm8EumE8vk%2BWbpubU4BFzWacZHtntcrZc4Ql%2Bx%2F3keZEQqaK%2FxqKfU%2F3h1X9KDRWNa%2BsrcCg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a65b493f6c8cdf73-IAD
 
