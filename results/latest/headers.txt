@@ -1,29 +1,29 @@
 HTTP/2 200 
-content-encoding: gzip
-access-control-max-age: 86400
-x-pypi-last-serial: 44450436
-access-control-allow-methods: GET
 access-control-allow-origin: *
+access-control-allow-methods: GET
+access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
+referrer-policy: origin-when-cross-origin
+etag: "1wtTCrJyxEpMMYrWG/H+Tg"
+x-pypi-last-serial: 41062054
+server: gunicorn
+content-encoding: gzip
 cache-control: max-age=600, public
+access-control-max-age: 86400
 content-security-policy: default-src 'none'; sandbox allow-top-navigation
 access-control-expose-headers: X-PyPI-Last-Serial
-referrer-policy: origin-when-cross-origin
-etag: "f/Mgi96izXE2cpuDEKgywg"
-access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
-server: gunicorn
 accept-ranges: bytes
-date: Sun, 06 Dec 2026 12:26:43 GMT
-x-served-by: cache-iad-kcgs7200135-IAD, cache-iad-kcgs7200158-IAD
-x-cache: MISS, HIT
-x-cache-hits: 0, 4
-x-timer: S1796560004.877850,VS0,VE0
+date: Sun, 06 Dec 2026 12:27:01 GMT
+x-served-by: cache-iad-kcgs7200052-IAD, cache-iad-kcgs7200052-IAD, cache-iad-kcgs7200080-IAD, cache-chi-kmdw8640062-CHI
+x-cache: MISS, HIT, HIT
+x-cache-hits: 0, 19743, 1
+x-timer: S1796560022.507153,VS0,VE1
 content-type: text/html
-vary: Accept, Accept-Encoding
+vary: Accept-Encoding, Accept
 strict-transport-security: max-age=31536000; includeSubDomains; preload
 x-frame-options: deny
 x-xss-protection: 1; mode=block
 x-content-type-options: nosniff
 x-permitted-cross-domain-policies: none
 permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
-content-length: 61340
+content-length: 291733
 
