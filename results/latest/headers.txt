@@ -1,21 +1,29 @@
 HTTP/2 200 
-date: Sun, 06 Dec 2026 12:27:51 GMT
-content-type: text/plain; charset=utf-8
-content-length: 260317
-vary: *
-x-usage-tokens: 455216
-x-ratelimit-limit: 20, 20;w=60
-x-ratelimit-remaining: 19
-content-encoding: br
-x-decompressed-content-length: 909202
-cache-control: no-transform
-server: cloudflare
-traceparent: 00-73fbf700e88c743bbf26dcf9bf107d50-b3ff60302a43217c-00
-x-cloud-trace-context: 73fbf700e88c743bbf26dcf9bf107d50/12970191211834057084
-via: 1.1 google
-alt-svc: h3=":443"; ma=86400
-cf-cache-status: DYNAMIC
-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2Bk8wHlMOX7FvqZ0l480dXW9RedsvIHE5iiWcztNKjeRQIQsX5Skm8EumE8vk%2BWbpubU4BFzWacZHtntcrZc4Ql%2Bx%2F3keZEQqaK%2FxqKfU%2F3h1X9KDRWNa%2BsrcCg%3D%3D"}]}
-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-cf-ray: a65b493f6c8cdf73-IAD
+server: gunicorn
+access-control-expose-headers: X-PyPI-Last-Serial
+content-encoding: gzip
+access-control-allow-origin: *
+content-security-policy: default-src 'none'; sandbox allow-top-navigation
+etag: "x6faaSRMuUbiueFPD0YP0w"
+access-control-max-age: 86400
+cache-control: max-age=600, public
+x-pypi-last-serial: 43658408
+referrer-policy: origin-when-cross-origin
+access-control-allow-methods: GET
+access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
+accept-ranges: bytes
+date: Sun, 06 Dec 2026 12:28:06 GMT
+x-served-by: cache-iad-kiad7000065-IAD, cache-iad-kiad7000198-IAD, cache-dfw-kdfw8210155-DFW
+x-cache: MISS, HIT, HIT
+x-cache-hits: 0, 18, 0
+x-timer: S1796560087.756868,VS0,VE1
+content-type: text/html
+vary: Accept, Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
+content-length: 11606
 
