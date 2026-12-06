@@ -1,52 +1,29 @@
-HTTP/2 301 
-location: https://www.google.com/
-content-type: text/html; charset=UTF-8
-link: </shared_dict/homepage/73500b02c70db6f1dc8e31a0d118b1e4888b2e015c1c42ec371780de3d46d690.dict>; rel="compression-dictionary"
-content-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-nfqdprwQYRbHi8pRbQGbxA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
-cross-origin-opener-policy: same-origin-allow-popups; report-to="gws"
-report-to: {"group":"gws","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/gws/other"}]}
-permissions-policy: unload=()
-date: Sat, 05 Dec 2026 09:45:02 GMT
-expires: Mon, 04 Jan 2027 09:45:02 GMT
-cache-control: public, max-age=2592000
-server: gws
-content-length: 220
-x-xss-protection: 0
-x-frame-options: SAMEORIGIN
-alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
-
 HTTP/2 200 
-content-type: text/html; charset=UTF-8
-date: Sat, 05 Dec 2026 09:45:02 GMT
-expires: -1
-cache-control: private, max-age=0
-link: </shared_dict/homepage/73500b02c70db6f1dc8e31a0d118b1e4888b2e015c1c42ec371780de3d46d690.dict>; rel="compression-dictionary"
-strict-transport-security: max-age=31536000
-content-security-policy-report-only: object-src 'none';base-uri 'self';script-src 'nonce-Ghe1sgX1TH_RDcMfm9ghKw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
-cross-origin-opener-policy: same-origin-allow-popups; report-to="gws"
-report-to: {"group":"gws","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/gws/other"}]}
-accept-ch: Sec-CH-Prefers-Color-Scheme
-accept-ch: Downlink
-accept-ch: RTT
-accept-ch: Sec-CH-UA-Form-Factors
-accept-ch: Sec-CH-UA-Platform
-accept-ch: Sec-CH-UA-Platform-Version
-accept-ch: Sec-CH-UA-Full-Version
-accept-ch: Sec-CH-UA-Arch
-accept-ch: Sec-CH-UA-Model
-accept-ch: Sec-CH-UA-Bitness
-accept-ch: Sec-CH-UA-Full-Version-List
-accept-ch: Sec-CH-UA-WoW64
-permissions-policy: unload=()
-p3p: CP="This is not a P3P policy! See g.co/p3phelp for more info."
-content-encoding: br
-server: gws
-content-length: 66352
-x-xss-protection: 0
-x-frame-options: SAMEORIGIN
-set-cookie: __Secure-STRP=ABNhA6g45Abv-MOAdth-U_fdwHa7qSS-mun7WUYdNDYIKzJMj5DBUsFnuCvXb400xVNNx3hGDa3yVEchcn_Nr0fomAK3l0SsnMUg; expires=Sat, 05-Dec-2026 09:50:02 GMT; path=/; domain=.google.com; Secure; SameSite=strict
-set-cookie: SEARCH_SAMESITE=CgQIuKIB; expires=Thu, 03-Jun-2027 09:45:02 GMT; path=/; domain=.google.com; SameSite=strict
-set-cookie: AEC=Aaa9EJqwy4955k1L8C55i7KdGqlQfIYMW-a6bUJaBwI4ZKBLOXxM1qmGaQ; expires=Thu, 03-Jun-2027 09:45:02 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
-set-cookie: NID=CvYBCAESqAEBM9Agl2euoaWm2L3_o0lfq3ydl3nkiQlvRycak_ooTljmpBnw3P-AH9HwU8WXVTN69BS2CZteF23jtNvSvkaa2eFJFuBU1l5be0w9NTF9uZ8j2rp1IqQgeIG5k-QsO97qIStIlQSrmNeDM7QyuXjGWZM7Z46M5u71wlxhIxpfAf2YI22txvcG9hXxTiDNwOJkKVKYMshcbdkLuz3EIU8XBXj151h-xpAoATJFAXBKQs-6fy-3KUrjO5VC10CK_Ywzzr26HZSOI_VwsylxZiBlhr-kIM-H-35Z8QhEUssmMqt7l0gEqbDLFQWkReZDr84H; expires=Sun, 06-Jun-2027 09:45:02 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
-alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+content-encoding: gzip
+access-control-max-age: 86400
+x-pypi-last-serial: 44450436
+access-control-allow-methods: GET
+access-control-allow-origin: *
+cache-control: max-age=600, public
+content-security-policy: default-src 'none'; sandbox allow-top-navigation
+access-control-expose-headers: X-PyPI-Last-Serial
+referrer-policy: origin-when-cross-origin
+etag: "f/Mgi96izXE2cpuDEKgywg"
+access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
+server: gunicorn
+accept-ranges: bytes
+date: Sun, 06 Dec 2026 12:26:43 GMT
+x-served-by: cache-iad-kcgs7200135-IAD, cache-iad-kcgs7200158-IAD
+x-cache: MISS, HIT
+x-cache-hits: 0, 4
+x-timer: S1796560004.877850,VS0,VE0
+content-type: text/html
+vary: Accept, Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
+content-length: 61340
 
