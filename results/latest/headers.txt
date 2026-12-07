@@ -1,11 +1,71 @@
-HTTP/2 503 
-date: Mon, 07 Dec 2026 12:48:43 GMT
-content-type: text/html
-cache-control: no-cache
-cf-cache-status: DYNAMIC
-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GzfBLQbem1eK7UpkHETbza5ddvAB5gmV%2BoeB80l%2FaAgbgaxjMN%2B%2FiMsOg1UETMpFITeNFKACiQDvyoXhwZPhuMO09bAdFr5XBk2aEs8OkJ46S5C7qHRgGOiaaq7p"}]}
-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-server: cloudflare
-cf-ray: a663a529ab7b38eb-SEA
-alt-svc: h3=":443"; ma=86400
+HTTP/2 302 
+server: nginx
+date: Mon, 07 Dec 2026 12:49:02 GMT
+content-type: text/plain; charset=utf-8
+content-length: 0
+x-archive-redirect-reason: found capture at 20260816115950
+location: https://web.archive.org/web/20260816115950/https://claw.cloud/
+server-timing: captures_list;dur=0.625342, exclusion.robots;dur=0.055291, exclusion.robots.policy;dur=0.042089, esindex;dur=0.011080, cdx.remote;dur=19.543815, LoadShardBlock;dur=432.787776, PetaboxLoader3.datanode;dur=256.022051, PetaboxLoader3.resolve;dur=38.046454
+x-app-server: wwwb-app267-dc8
+x-ts: 302
+x-tr: 479
+server-timing: TR;dur=0,Tw;dur=986,Tc;dur=4
+set-cookie: wb-p-SERVER=wwwb-app267; path=/
+x-location: All
+x-as: 8075
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: Microsoft
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+HTTP/2 200 
+server: nginx
+date: Mon, 07 Dec 2026 12:49:04 GMT
+content-type: text/html; charset=utf-8
+x-archive-orig-date: Sun, 16 Aug 2026 11:59:51 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: close
+x-archive-orig-server: cloudflare
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-content-security-policy: frame-ancestors 'self';
+x-archive-orig-set-cookie: WHMCSQ9NehDSSeIro=kt9ldhikp3qfam4dei8huord5m; path=/; secure; HttpOnly
+x-archive-orig-expires: Thu, 19 Nov 1981 08:52:00 GMT
+x-archive-orig-cache-control: no-store
+x-archive-orig-pragma: no-cache
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nDBvZ2dF6hgUssYyIz7MI%2BnYvTLVtKzH8kKTui9XskF0YbsdemOFdeo0BrMAnK2rvjrBvtInaMFHn%2F7REotlJddN%2BvoCEkgyRz5lGitvYdqw8Icv5Vzx%2BCqgjs8S"}]}
+x-archive-orig-cf-cache-status: DYNAMIC
+x-archive-orig-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
+x-archive-orig-server-timing: cfEdge;dur=5,cfOrigin;dur=866
+x-archive-orig-cf-ray: a2c046776ec483bf-SEA
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+x-archive-guessed-content-type: text/html
+x-archive-guessed-charset: utf-8
+x-archive-orig-content-encoding: zstd
+memento-datetime: Sun, 16 Aug 2026 11:59:50 GMT
+link: <https://claw.cloud/>; rel="original", <https://web.archive.org/web/timemap/link/https://claw.cloud/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://claw.cloud/>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SPNOUTLINKS-20260816042902965-00059-zeno-k8s-spn-outlinks-78/SPNOUTLINKS-20260816091340408-00063-zeno-k8s-spn-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.463175, exclusion.robots;dur=0.032767, exclusion.robots.policy;dur=0.020581, esindex;dur=0.009738, cdx.remote;dur=142.435823, LoadShardBlock;dur=670.487185, PetaboxLoader3.datanode;dur=442.246037, PetaboxLoader3.resolve;dur=360.211185, load_resource;dur=339.013341
+x-app-server: wwwb-app246-dc8
+x-ts: 200
+x-tr: 1245
+server-timing: TR;dur=0,Tw;dur=1028,Tc;dur=1
+set-cookie: wb-p-SERVER=wwwb-app246; path=/
+x-location: All
+x-as: 8075
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: Microsoft
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+content-encoding: gzip
 

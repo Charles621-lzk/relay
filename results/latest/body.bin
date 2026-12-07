@@ -1,3 +1,85 @@
-<html><body><h1>503 Service Unavailable</h1>
-No server is available to handle this request.
-</body></html>
+<!doctype html>
+<html>
+
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://claw.cloud/","20260816115950","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1786881590");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+  <meta charset="utf-8"/>
+  <link rel="icon" href="/web/20260816115950im_/https://claw.cloud/assets/new-home-bundle/favicon.ico"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="applicable-device" content="pc,mobile">
+  <meta name="theme-color" content="#000000"/>
+  <meta name="title" content="ClawCloud | Cloud Infrastructure And Platform for Developers"/>
+  <meta name="description" content="High Performance, low cost VPS. User-friendly dev and deploy platform, ClawCloud helps developers to quickly build, deploy, manage and deliver projects faster to the market."/>
+  <meta name="keywords" content="ClawCloud, Dedicated VPS, high performance, low cost, unbeatable value"/>
+  <meta property="og:title" content="ClawCloud | Cloud Infrastructure And Platform for Developers"/>
+  <meta property="og:url" content="/web/20260816115950/https://claw.cloud/"/>
+  <meta property="og:image" content="/web/20260816115950im_/https://claw.cloud/assets/new-home-bundle/images/clawcloud.png"/>
+  <meta property="og:description" content="High Performance, low cost VPS. User-friendly dev and deploy platform, ClawCloud helps developers to quickly build, deploy, manage and deliver projects faster to the market."/>
+  <title>ClawCloud | Cloud Infrastructure And Platform for Developers</title>
+  <script>
+    window.$$clawCloud ={
+      csrfToken: "43f549b6e01adce927fead05c3d6c51c822d9884",
+      language: "english",
+      clientfirstname: "",
+      clientlastname: "",
+      clientemail: "",
+      oauthUrls: '{"Google":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/accounts.google.com\/o\/oauth2\/v2\/auth?scope=openid+profile+email&client_id=1051304443790-79f5ct64e9m9g0og6isu8h4figrguh0n.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fclaw.cloud%2Fmodules%2Faddons%2FThirdPartyLogin%2Fcallback.php%3Fname%3DGoogle%26rp%3Dlogin&response_type=code&state=568c1d4b7e904ec3-1786881591.7356","GitHub":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/github.com\/login\/oauth\/authorize?scope=user&client_id=Ov23liRO7m3lyuWsrX8b&redirect_uri=https%3A%2F%2Fclaw.cloud%2Fmodules%2Faddons%2FThirdPartyLogin%2Fcallback.php%3Fname%3DGitHub%26rp%3Dlogin&state=568c1d4b7e904ec3-1786881591.7356"}',
+      webConfig: {"links":{"supportClawCloudEmail":"","contactSalesClawCloudEmail":"business@claw.cloud","footerOrderNow":"\/products\/vps","index":{"bannerButton":"\/products\/vps","productLeft":"\/cart.php?a=add&pid=11","productRight":"\/cart.php?a=add&pid=13","vps":"\/products\/cloud\/vps","gameServer":"\/products\/game-server"},"vps":{"table":{"1":{"link":"\/cart.php?a=add&pid=11 "},"2":{"link":"\/cart.php?a=add&pid=12"},"3":{"link":"\/cart.php?a=add&pid=13"},"4":{"link":"\/cart.php?a=add&pid=14"},"5":{"link":"\/cart.php?a=add&pid=15"},"7":{"link":"\/cart.php?a=add&pid=55"},"8":{"link":"\/cart.php?a=add&pid=56"},"9":{"link":"\/cart.php?a=add&pid=57"},"11":{"link":"\/cart.php?a=add&pid=58"},"12":{"link":"\/cart.php?a=add&pid=32"},"13":{"link":"\/cart.php?a=add&pid=33"},"14":{"link":"\/cart.php?a=add&pid=34"},"15":{"link":"\/cart.php?a=add&pid=35"},"16":{"link":"\/cart.php?a=add&pid=36"},"17":{"link":"\/cart.php?a=add&pid=37"},"18":{"link":"\/cart.php?a=add&pid=38"}}},"gameserver":{"unlockPlan":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/game-servers\/subscription-plan","goToConsole":"\/clientarea.php","soulmask":"\/cart.php?gid=1","palworld":"\/cart.php?a=add&pid=8","satisfactory":"\/cart.php?a=add&pid=23","valheim":"\/cart.php?a=add&pid=24","rust":"\/cart.php?a=add&pid=25","vrising":"\/cart.php?a=add&pid=26","abioticFactor":"\/cart.php?a=add&pid=27","minecraft":"\/cart.php?a=add&pid=28","arkSurvivalEvolved":"\/cart.php?a=add&pid=29"},"affiliate":{"joinNow":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/news-and-blogs\/clawcloud-affiliate-program-ending-notice","moreQuestionsEmail":"affiliate@claw.cloud","joinFlow":["https:\/\/web.archive.org\/web\/20260816115950\/http:\/\/app.impact.com\/campaign-campaign-info-v2\/Clawcloud-(Singapore)-Private-Limited.brand","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/faq\/how-to-join-the-clawcloud-affiliate-program-and-promote#creating-promotion-links","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/faq\/how-to-join-the-clawcloud-affiliate-program-and-promote#withdrawal-methods","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/discord.gg\/DMbdPBCkTf"],"joinDiscord":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/discord.gg\/FHqyhXMYaR","submitNow":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/clawcloud.notion.site\/19ab743915b18097989de3c7e4f98c88"},"cloud":{"headerOrderNow":{"vps":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vps","vds":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vds","windows":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vds-windows","cnOptimization":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/china-optimized"},"affiliateNews":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/www.vpsbenchmarks.com\/hosters\/clawcloud"}},"data":{"affiliate":{"saleEarnRate":"30%","affiliateDays":"90"}},"clawCloud":"CLAWCLOUD","homeViewMore":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/run.claw.cloud"},
+    };
+  </script>
+    <script async src="https://web.archive.org/web/20260816115950js_/https://www.googletagmanager.com/gtag/js?id=G-PSW1NXWT85"></script>
+  <script>
+    
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    
+    gtag('config', 'G-PSW1NXWT85');
+  </script>
+    <script src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/iconfont.js?v=20250109103000"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/runtime.9b483ceba4d7fc6c0839.js"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/antd.vendor.d4401b18e2b9d8714d62.js"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/utility.vendor.e554e0d80b60b374c812.js"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/react.vendor.b7ad27f917e9def187fb.js"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/40.e678df910cf301bb4d8a.js"></script>
+  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/main.848ce07df44bec56915e.js"></script>
+  <link href="/web/20260816115950cs_/https://claw.cloud/assets/new-home-bundle/static/css/40.9f8027b9.css" rel="stylesheet"/>
+  <link href="/web/20260816115950cs_/https://claw.cloud/assets/new-home-bundle/static/css/main.78545f42.css" rel="stylesheet"/>
+</head>
+
+<body><noscript>You need to enable JavaScript to run this app.</noscript>
+  <div id="root"></div>
+<script type="module" src="https://web.archive.org/web/20260816115950jm_/https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;6aba744e0f484a25af05a796f8229ef2&quot;,&quot;r&quot;:1}" crossorigin="anonymous"></script>
+</body>
+
+</html>
+<!--
+     FILE ARCHIVED ON 11:59:50 Aug 16, 2026 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:49:04 Dec 07, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.463
+  exclusion.robots: 0.032
+  exclusion.robots.policy: 0.02
+  esindex: 0.009
+  cdx.remote: 142.435
+  LoadShardBlock: 670.487 (3)
+  PetaboxLoader3.datanode: 442.246 (4)
+  PetaboxLoader3.resolve: 360.211 (2)
+  load_resource: 339.013
+-->
