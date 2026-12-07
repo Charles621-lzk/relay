@@ -1,12 +1,69 @@
-HTTP/2 403 
-date: Mon, 07 Dec 2026 12:27:28 GMT
-content-type: text/html; charset=UTF-8
-content-length: 8241
-cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
-expires: Thu, 01 Jan 1970 00:00:01 GMT
-referrer-policy: same-origin
-x-frame-options: SAMEORIGIN
-server: cloudflare
-cf-ray: a66386510e74de63-LAX
-alt-svc: h3=":443"; ma=86400
+HTTP/2 302 
+server: nginx
+date: Mon, 07 Dec 2026 12:27:46 GMT
+content-type: text/plain; charset=utf-8
+content-length: 0
+x-archive-redirect-reason: found capture at 20260520034151
+location: https://web.archive.org/web/20260520034151/https://docs.claw.cloud/zh-hans/legal/legal
+server-timing: captures_list;dur=0.628883, exclusion.robots;dur=0.053316, exclusion.robots.policy;dur=0.036212, esindex;dur=0.013524, cdx.remote;dur=6.331260, LoadShardBlock;dur=269.767464, PetaboxLoader3.datanode;dur=123.636879, PetaboxLoader3.resolve;dur=22.435340
+x-app-server: wwwb-app222-dc8
+x-ts: 302
+x-tr: 294
+server-timing: TR;dur=0,Tw;dur=798,Tc;dur=2
+set-cookie: wb-p-SERVER=wwwb-app222; path=/
+x-location: All
+x-as: 8075
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: Microsoft
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+HTTP/2 200 
+server: nginx
+date: Mon, 07 Dec 2026 12:27:59 GMT
+content-type: text/html; charset=utf-8
+x-archive-orig-date: Wed, 20 May 2026 03:41:51 GMT
+x-archive-orig-access-control-allow-origin: *
+x-archive-orig-cache-control: public, max-age=0, must-revalidate
+x-archive-orig-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-archive-orig-link: </assets/style.hLUNmo8G.css>; rel="preload stylesheet"; as=style, </assets/chunks/theme.C7SUX9VZ.js>; rel="modulepreload", </assets/chunks/framework.CzToka2B.js>; rel="modulepreload", </assets/zh-hans_legal_legal.md.wUYlrHV3.lean.js>; rel="modulepreload"
+x-archive-orig-referrer-policy: strict-origin-when-cross-origin
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o8Q0NUeMPoIvUsQwtSkw0LiBaELsFL6jmtW2X%2BUe3EAExphSqpoQbZNyd%2BO0OVMKqMI48mOirq3wAZrMPl3qTEa6TdK3jpTCfTIfST7VH0vkYGhPURaCafJmJfQU2PKGBo8O717joZSnDfrX3GM%3D"}]}
+x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
+x-archive-orig-server-timing: cfEdge;dur=5,cfOrigin;dur=182
+x-archive-orig-server: cloudflare
+x-archive-orig-vary: accept-encoding
+x-archive-orig-cf-cache-status: DYNAMIC
+x-archive-orig-x-crawler-content-encoding: br
+x-archive-orig-cf-ray: 9fe853fe5c029c58-IAD
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+x-archive-orig-content-length: 89897
+x-archive-guessed-content-type: text/html
+x-archive-guessed-charset: latin1
+memento-datetime: Wed, 20 May 2026 03:41:51 GMT
+link: <https://docs.claw.cloud/zh-hans/legal/legal>; rel="original", <https://web.archive.org/web/timemap/link/https://docs.claw.cloud/zh-hans/legal/legal>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://docs.claw.cloud/zh-hans/legal/legal>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: CC-MAIN-2026-21-1778213376977.44-0048/CC-MAIN-20260520031635-20260520061635-00979.warc.gz
+server-timing: captures_list;dur=0.407471, exclusion.robots;dur=0.038464, exclusion.robots.policy;dur=0.028191, esindex;dur=0.006956, cdx.remote;dur=46.133752, LoadShardBlock;dur=11872.241738, PetaboxLoader3.datanode;dur=289.532691, PetaboxLoader3.resolve;dur=194.357444, load_resource;dur=281.877643
+x-app-server: wwwb-app265-dc8
+x-ts: 200
+x-tr: 12261
+server-timing: TR;dur=0,Tw;dur=779,Tc;dur=9
+set-cookie: wb-p-SERVER=wwwb-app265; path=/
+x-location: All
+x-as: 8075
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: Microsoft
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+content-encoding: gzip
 
