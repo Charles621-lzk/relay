@@ -1,65 +1,29 @@
-HTTP/2 302 
-server: nginx
-date: Mon, 07 Dec 2026 12:53:46 GMT
-content-type: text/plain; charset=utf-8
-content-length: 0
-x-archive-redirect-reason: found capture at 20260513002924
-location: https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261
-server-timing: captures_list;dur=0.532258, exclusion.robots;dur=0.051768, exclusion.robots.policy;dur=0.038675, esindex;dur=0.009836, cdx.remote;dur=20.152922, LoadShardBlock;dur=287.778809, PetaboxLoader3.datanode;dur=225.274879, PetaboxLoader3.resolve;dur=25.191779
-x-app-server: wwwb-app220-dc8
-x-ts: 302
-x-tr: 334
-server-timing: TR;dur=0,Tw;dur=1500,Tc;dur=6
-set-cookie: wb-p-SERVER=wwwb-app220; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
-
 HTTP/2 200 
-server: nginx
-date: Mon, 07 Dec 2026 12:53:49 GMT
-content-type: text/html; charset=utf-8
-x-archive-orig-date: Wed, 13 May 2026 00:29:24 GMT
-x-archive-orig-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=08%2B7Y%2BFR%2F1A%2B2SrNSxfS47xlfH9AzFOAeGnydkMIdUTCeF21UsvaxWIno99Ba4UocZdA4Pr3tgLNAW2cVjYMCauRpjMjUuPekWHwDYPBj%2F9WUMlHP1fYyoYWoVAq6kvujsnMHUGPNhDNb7h2WTNLw0MZy%2FLi%2BA%3D%3D"}]}
-x-archive-orig-vary: Accept-Encoding
-x-archive-orig-x-frame-options: DENY
-x-archive-orig-cf-cache-status: DYNAMIC
-x-archive-orig-nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-x-archive-orig-server-timing: cfCacheStatus;desc="DYNAMIC"
-x-archive-orig-server-timing: cfEdge;dur=5,cfOrigin;dur=263
-x-archive-orig-x-crawler-content-encoding: zstd
-x-archive-orig-server: cloudflare
-x-archive-orig-cf-ray: 9fad8c6f6fb1d143-IAD
-x-archive-orig-alt-svc: h3=":443"; ma=86400
-x-archive-orig-content-length: 58037
-x-archive-guessed-content-type: text/html
-x-archive-guessed-charset: utf-8
-memento-datetime: Wed, 13 May 2026 00:29:24 GMT
-link: <https://question.run.claw.cloud/questions/10010000000003261>; rel="original", <https://web.archive.org/web/timemap/link/https://question.run.claw.cloud/questions/10010000000003261>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://question.run.claw.cloud/questions/10010000000003261>; rel="timegate"
-content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
-x-archive-src: CC-MAIN-2026-21-1778213377557.42-0008/CC-MAIN-20260512235458-20260513025458-00162.warc.gz
-server-timing: captures_list;dur=0.685085, exclusion.robots;dur=0.059134, exclusion.robots.policy;dur=0.043340, esindex;dur=0.009665, cdx.remote;dur=109.845997, LoadShardBlock;dur=317.575434, PetaboxLoader3.datanode;dur=290.827465, load_resource;dur=212.635692, PetaboxLoader3.resolve;dur=68.188730
-x-app-server: wwwb-app244-dc8
-x-ts: 200
-x-tr: 785
-server-timing: TR;dur=0,Tw;dur=1490,Tc;dur=3
-set-cookie: wb-p-SERVER=wwwb-app244; path=/
-x-location: All
-x-as: 8075
-x-rl: 0
-x-na: 0
-x-page-cache: MISS
-server-timing: MISS
-x-nid: Microsoft
-referrer-policy: no-referrer-when-downgrade
-permissions-policy: interest-cohort=()
-x-sd: 0
+content-security-policy: base-uri 'self'; connect-src 'self' https://api.github.com/repos/ https://api.github.com/search/issues https://gitlab.com/api/ https://analytics.python.org *.ethicalads.io https://api.pwnedpasswords.com https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/sre/mathmaps/ https://2p66nmmycsj3.statuspage.io; default-src 'none'; font-src 'self'; form-action 'self' https://checkout.stripe.com https://billing.stripe.com; frame-ancestors 'none'; frame-src 'none'; img-src 'self' https://pypi-camo.freetls.fastly.net/ *.ethicalads.io ethicalads.blob.core.windows.net; script-src 'self' https://analytics.python.org *.ethicalads.io 'sha256-U3hKDidudIaxBDEzwGJApJgPEf2mWk6cfMWghrAa6i0=' https://cdn.jsdelivr.net/npm/mathjax@3.2.2/ 'sha256-1CldwzdEg2k1wTmf7s5RWVd7NMXI/7nxxjJM2C4DqII='; style-src 'self' *.ethicalads.io 'sha256-2YHqZokjiizkHi1Zt+6ar0XJ0OeEy/egBnlm+MDMtrM=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-JLEjeN9e5dGsz5475WyRaoA4eQOdNPxDIeUhclnJDCE=' 'sha256-mQyxHEuwZJqpxCw3SLmc4YOySNKXunyu2Oiz1r3/wAE=' 'sha256-OCf+kv5Asiwp++8PIevKBYSgnNLNUZvxAp4a7wMLuKA=' 'sha256-h5LOiLhk6wiJrGsG5ItM0KimwzWQH/yAcmoJDJL//bY='
+server: gunicorn
+etag: "GzjNbpDYZBPAezXlh/pOog"
+access-control-max-age: 86400
+cache-control: max-age=900, public
+access-control-allow-methods: GET
+referrer-policy: origin-when-cross-origin
+access-control-expose-headers: X-PyPI-Last-Serial
+access-control-allow-origin: *
+content-type: application/json
 content-encoding: gzip
+x-pypi-last-serial: 43957924
+access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
+accept-ranges: bytes
+date: Mon, 07 Dec 2026 13:14:08 GMT
+x-served-by: cache-iad-khef600089-IAD, cache-iad-khef600075-IAD, cache-chi-kmdw8640026-CHI
+x-cache: MISS, HIT, HIT
+x-cache-hits: 0, 11, 2
+x-timer: S1796649248.121569,VS0,VE0
+vary: Accept-Encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
+content-length: 110739
 
