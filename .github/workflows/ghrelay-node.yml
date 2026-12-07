@@ -1,0 +1,59 @@
+name: ghrelay-node
+# 零成本临时出口节点 (Actions 6h 会话)
+# 用法: 网页 Actions 页手动 Run workflow -> 本地 python node_extract.py
+# 风险: 见 REMOTE-EXIT-部署.md (GitHub 条款: Actions 仅限开发测试用途, 违规有封号风险)
+on:
+  workflow_dispatch:
+  # 若需自动续期(5h 一次), 取消下面两行注释; 注意公开仓库分钟数无限/私有 2000min/月
+  # schedule:
+  #   - cron: '0 */5 * * *'
+permissions:
+  contents: write
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xray and cloudflared
+        run: |
+          curl -sL -o xray.zip https://github.com/XTLS/Xray-core/releases/download/v1.8.24/Xray-linux-64.zip
+          unzip -q xray.zip -d xray
+          curl -sL -o cf https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+          chmod +x xray/xray cf
+      - name: Generate random uuid and path
+        run: |
+          UUID=$(cat /proc/sys/kernel/random/uuid)
+          WPATH="/$(head -c 12 /dev/urandom | base64 | tr -dc 'a-z0-9' | head -c 8)"
+          cat > cfg.json <<EOF
+          {
+            "log": { "loglevel": "warning" },
+            "inbounds": [
+              { "listen": "0.0.0.0", "port": 8080, "protocol": "vless",
+                "settings": { "clients": [ { "id": "$UUID", "level": 0 } ], "decryption": "none" },
+                "streamSettings": { "network": "ws", "wsSettings": { "path": "$WPATH" } } }
+            ],
+            "outbounds": [ { "protocol": "freedom" } ]
+          }
+          EOF
+          echo "UUID=$UUID" >> "$GITHUB_ENV"
+          echo "WPATH=$WPATH" >> "$GITHUB_ENV"
+      - name: Start node and publish node.json
+        run: |
+          ./xray/xray run -c cfg.json > xray.log 2>&1 &
+          sleep 2
+          ./cf tunnel --url http://localhost:8080 --no-autoupdate > cf.log 2>&1 &
+          URL=""
+          for i in $(seq 1 40); do
+            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' cf.log | head -1)
+            [ -n "$URL" ] && break
+            sleep 3
+          done
+          echo "NODE_URL=$URL"
+          if [ -z "$URL" ]; then echo "tunnel failed, cf.log:"; cat cf.log; exit 1; fi
+          jq -n --arg w "wss://$URL" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
+          cat node.json
+          git config user.name "actions[bot]"
+          git config user.email "actions[bot]@users.noreply.github.com"
+          git add node.json && git commit -m "node.json update" && git push || echo "git push skipped (node.json 未提交, 用 --watch 抓运行日志)"
+          for i in $(seq 1 330); do sleep 60; done
