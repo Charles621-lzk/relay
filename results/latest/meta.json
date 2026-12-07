@@ -1,5 +1,5 @@
 {
-  "url": "https://r.jina.ai/https://dns.google/resolve?name=claw.cloud&type=A",
-  "status": "HTTP/2 200 ",
-  "ts": 1796647534
+  "url": "https://claw.cloud/",
+  "status": "HTTP/2 503 ",
+  "ts": 1796647723
 }
