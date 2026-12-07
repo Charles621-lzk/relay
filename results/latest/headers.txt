@@ -1,15 +1,21 @@
-HTTP/2 200 
-x-content-type-options: nosniff
-strict-transport-security: max-age=31536000; includeSubDomains; preload
-access-control-allow-origin: *
-date: Mon, 07 Dec 2026 12:44:58 GMT
-expires: Mon, 07 Dec 2026 12:44:58 GMT
-cache-control: private, max-age=300
-content-type: application/json; charset=UTF-8
+HTTP/2 404 
+server: nginx
+date: Mon, 07 Dec 2026 12:45:19 GMT
+content-type: text/html
+server-timing: captures_list;dur=0.538260, exclusion.robots;dur=0.068253, exclusion.robots.policy;dur=0.058144, esindex;dur=0.008059, cdx.remote;dur=19.351412, LoadShardBlock;dur=418.881005, PetaboxLoader3.resolve;dur=96.524481, PetaboxLoader3.datanode;dur=133.684252
+x-app-server: wwwb-app233-dc8
+x-ts: 404
+x-tr: 474
+server-timing: TR;dur=0,Tw;dur=802,Tc;dur=13
+set-cookie: wb-p-SERVER=wwwb-app233; path=/
+x-location: All
+x-as: 8075
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+x-nid: Microsoft
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
 content-encoding: gzip
-server: HTTP server (unknown)
-content-length: 188
-x-xss-protection: 0
-x-frame-options: SAMEORIGIN
-alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
 
