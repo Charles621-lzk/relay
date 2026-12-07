@@ -1,71 +1,1024 @@
-<!doctype html>
-<html>
 
-<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+
+<!DOCTYPE html>
+<html lang="en-US">
+  <head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
 <script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
 <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
 <script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
     __wm.init("https://web.archive.org/web");
-  __wm.wombat("https://claw.cloud/","20260816115950","https://web.archive.org/","web","https://web-static.archive.org/_static/",
-	      "1786881590");
+  __wm.wombat("https://question.run.claw.cloud/questions/10010000000003261","20260513002924","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1778632164");
 </script>
 <link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
 <link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
 <!-- End Wayback Rewrite JS Include -->
 
-  <meta charset="utf-8"/>
-  <link rel="icon" href="/web/20260816115950im_/https://claw.cloud/assets/new-home-bundle/favicon.ico"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <meta name="applicable-device" content="pc,mobile">
-  <meta name="theme-color" content="#000000"/>
-  <meta name="title" content="ClawCloud | Cloud Infrastructure And Platform for Developers"/>
-  <meta name="description" content="High Performance, low cost VPS. User-friendly dev and deploy platform, ClawCloud helps developers to quickly build, deploy, manage and deliver projects faster to the market."/>
-  <meta name="keywords" content="ClawCloud, Dedicated VPS, high performance, low cost, unbeatable value"/>
-  <meta property="og:title" content="ClawCloud | Cloud Infrastructure And Platform for Developers"/>
-  <meta property="og:url" content="/web/20260816115950/https://claw.cloud/"/>
-  <meta property="og:image" content="/web/20260816115950im_/https://claw.cloud/assets/new-home-bundle/images/clawcloud.png"/>
-  <meta property="og:description" content="High Performance, low cost VPS. User-friendly dev and deploy platform, ClawCloud helps developers to quickly build, deploy, manage and deliver projects faster to the market."/>
-  <title>ClawCloud | Cloud Infrastructure And Platform for Developers</title>
-  <script>
-    window.$$clawCloud ={
-      csrfToken: "43f549b6e01adce927fead05c3d6c51c822d9884",
-      language: "english",
-      clientfirstname: "",
-      clientlastname: "",
-      clientemail: "",
-      oauthUrls: '{"Google":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/accounts.google.com\/o\/oauth2\/v2\/auth?scope=openid+profile+email&client_id=1051304443790-79f5ct64e9m9g0og6isu8h4figrguh0n.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fclaw.cloud%2Fmodules%2Faddons%2FThirdPartyLogin%2Fcallback.php%3Fname%3DGoogle%26rp%3Dlogin&response_type=code&state=568c1d4b7e904ec3-1786881591.7356","GitHub":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/github.com\/login\/oauth\/authorize?scope=user&client_id=Ov23liRO7m3lyuWsrX8b&redirect_uri=https%3A%2F%2Fclaw.cloud%2Fmodules%2Faddons%2FThirdPartyLogin%2Fcallback.php%3Fname%3DGitHub%26rp%3Dlogin&state=568c1d4b7e904ec3-1786881591.7356"}',
-      webConfig: {"links":{"supportClawCloudEmail":"","contactSalesClawCloudEmail":"business@claw.cloud","footerOrderNow":"\/products\/vps","index":{"bannerButton":"\/products\/vps","productLeft":"\/cart.php?a=add&pid=11","productRight":"\/cart.php?a=add&pid=13","vps":"\/products\/cloud\/vps","gameServer":"\/products\/game-server"},"vps":{"table":{"1":{"link":"\/cart.php?a=add&pid=11 "},"2":{"link":"\/cart.php?a=add&pid=12"},"3":{"link":"\/cart.php?a=add&pid=13"},"4":{"link":"\/cart.php?a=add&pid=14"},"5":{"link":"\/cart.php?a=add&pid=15"},"7":{"link":"\/cart.php?a=add&pid=55"},"8":{"link":"\/cart.php?a=add&pid=56"},"9":{"link":"\/cart.php?a=add&pid=57"},"11":{"link":"\/cart.php?a=add&pid=58"},"12":{"link":"\/cart.php?a=add&pid=32"},"13":{"link":"\/cart.php?a=add&pid=33"},"14":{"link":"\/cart.php?a=add&pid=34"},"15":{"link":"\/cart.php?a=add&pid=35"},"16":{"link":"\/cart.php?a=add&pid=36"},"17":{"link":"\/cart.php?a=add&pid=37"},"18":{"link":"\/cart.php?a=add&pid=38"}}},"gameserver":{"unlockPlan":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/game-servers\/subscription-plan","goToConsole":"\/clientarea.php","soulmask":"\/cart.php?gid=1","palworld":"\/cart.php?a=add&pid=8","satisfactory":"\/cart.php?a=add&pid=23","valheim":"\/cart.php?a=add&pid=24","rust":"\/cart.php?a=add&pid=25","vrising":"\/cart.php?a=add&pid=26","abioticFactor":"\/cart.php?a=add&pid=27","minecraft":"\/cart.php?a=add&pid=28","arkSurvivalEvolved":"\/cart.php?a=add&pid=29"},"affiliate":{"joinNow":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/news-and-blogs\/clawcloud-affiliate-program-ending-notice","moreQuestionsEmail":"affiliate@claw.cloud","joinFlow":["https:\/\/web.archive.org\/web\/20260816115950\/http:\/\/app.impact.com\/campaign-campaign-info-v2\/Clawcloud-(Singapore)-Private-Limited.brand","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/faq\/how-to-join-the-clawcloud-affiliate-program-and-promote#creating-promotion-links","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/docs.claw.cloud\/en\/faq\/how-to-join-the-clawcloud-affiliate-program-and-promote#withdrawal-methods","https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/discord.gg\/DMbdPBCkTf"],"joinDiscord":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/discord.gg\/FHqyhXMYaR","submitNow":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/clawcloud.notion.site\/19ab743915b18097989de3c7e4f98c88"},"cloud":{"headerOrderNow":{"vps":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vps","vds":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vds","windows":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/cloud-vds-windows","cnOptimization":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/claw.cloud\/store\/china-optimized"},"affiliateNews":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/www.vpsbenchmarks.com\/hosters\/clawcloud"}},"data":{"affiliate":{"saleEarnRate":"30%","affiliateDays":"90"}},"clawCloud":"CLAWCLOUD","homeViewMore":"https:\/\/web.archive.org\/web\/20260816115950\/https:\/\/run.claw.cloud"},
-    };
-  </script>
-    <script async src="https://web.archive.org/web/20260816115950js_/https://www.googletagmanager.com/gtag/js?id=G-PSW1NXWT85"></script>
-  <script>
+    <meta charset="utf-8"/>
+    <title>IMPORTANT: ClawCloud Run Service Discontinuation &amp; Refund Notice - ClawCloud Run Question</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <meta name="theme-color"/>
+    <meta name="description" content="Dear Customers, After careful consideration, we have made the difficult decision to discontinue our product and related services. We sincerely appreciate your trust and support throughout our journey together. This notice provides the full ..." data-rh="true"/>
+    <meta name="generator" content="Answer 1.7.0 - https://github.com/apache/answer version 20cd4d7">
+    <meta name="keywords" content="support" data-rh="true"/>
     
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    
-    gtag('config', 'G-PSW1NXWT85');
-  </script>
-    <script src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/iconfont.js?v=20250109103000"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/runtime.9b483ceba4d7fc6c0839.js"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/antd.vendor.d4401b18e2b9d8714d62.js"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/utility.vendor.e554e0d80b60b374c812.js"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/react.vendor.b7ad27f917e9def187fb.js"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/40.e678df910cf301bb4d8a.js"></script>
-  <script defer="defer" src="/web/20260816115950js_/https://claw.cloud/assets/new-home-bundle/static/js/main.848ce07df44bec56915e.js"></script>
-  <link href="/web/20260816115950cs_/https://claw.cloud/assets/new-home-bundle/static/css/40.9f8027b9.css" rel="stylesheet"/>
-  <link href="/web/20260816115950cs_/https://claw.cloud/assets/new-home-bundle/static/css/main.78545f42.css" rel="stylesheet"/>
-</head>
 
-<body><noscript>You need to enable JavaScript to run this app.</noscript>
-  <div id="root"></div>
-<script type="module" src="https://web.archive.org/web/20260816115950jm_/https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;6aba744e0f484a25af05a796f8229ef2&quot;,&quot;r&quot;:1}" crossorigin="anonymous"></script>
+    <link rel="canonical" href="https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261"/>
+    <link rel="manifest" href="/web/20260513002924/https://question.run.claw.cloud/manifest.json"/>
+    <link rel="search" type="application/opensearchdescription+xml" href="/web/20260513002924/https://question.run.claw.cloud/opensearch.xml" title="ClawCloud Run Question"/>
+    <link href="/web/20260513002924cs_/https://question.run.claw.cloud/static/css/main.ac6d1f30.css" rel="stylesheet"/>
+    <link href="/web/20260513002924cs_/https://question.run.claw.cloud/custom.css" rel="stylesheet"/>
+    <link rel="icon" type="image/png" href="https://web.archive.org/web/20260513002924im_/https://question.run.claw.cloud/uploads/branding/5qrgZqUeCKJ.ico" data-rh="true"/>
+    <link rel="icon" type="image/png" sizes="192x192" href="/web/20260513002924im_/https://question.run.claw.cloud/questions/10010000000003261" data-rh="true"/>
+    <link rel="apple-touch-icon" type="image/png" href="/web/20260513002924im_/https://question.run.claw.cloud/questions/10010000000003261" data-rh="true"/>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/chunk-mix1.56d6dd42.chunk.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/chunk-mix2.e8527dbf.chunk.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/chunk-mix3.f018e200.chunk.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/codemirror.0180b1fb.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/lezer.46f9bd74.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/react-dom.b6322e1c.chunk.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/chunk-nodesInitial.8c2ba90e.chunk.js"></script>
+    
+    <script defer="defer" src="/web/20260513002924js_/https://question.run.claw.cloud/static/js/main.4c67a493.js"></script>
+    
+    <script data-react-helmet="true" type="application/ld+json">{"@context":"https://web.archive.org/web/20260513002924/https://schema.org","@type":"QAPage","mainEntity":{"@type":"Question","name":"IMPORTANT: ClawCloud Run Service Discontinuation \u0026 Refund Notice","text":"\u003cp\u003eDear Customers,\u003c/p\u003e\n\u003cp\u003eAfter careful consideration, we have made the difficult decision to discontinue our product and related services. We sincerely appreciate your trust and support throughout our journey together. This notice provides the full timeline and details of the transition to help you plan accordingly.\u003c/p\u003e\n\u003ch2 id=\"discontinuation-schedule\"\u003eDiscontinuation Schedule\u003c/h2\u003e\n\u003cp\u003eThe following table outlines the timeline for each service module:\u003c/p\u003e\n\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eModule\u003c/th\u003e\n\u003cth\u003eAction\u003c/th\u003e\n\u003cth\u003eEffective Date (UTC)\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eConsole\u003c/td\u003e\n\u003ctd\u003eNew customer sign-ups and purchases suspended.\u003c/td\u003e\n\u003ctd\u003eApril 23, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eOfficial Website\u003c/td\u003e\n\u003ctd\u003eTaken offline; no longer visible to customers.\u003c/td\u003e\n\u003ctd\u003eMay 11, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eConsole\u003c/td\u003e\n\u003ctd\u003eExisting free-tier customers: all services discontinued.\u003c/td\u003e\n\u003ctd\u003eMay 11, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eConsole\u003c/td\u003e\n\u003ctd\u003eExisting paid customers: eligible for a pro-rated refund based on remaining service period. Submit a refund request via the provided form.\u003c/td\u003e\n\u003ctd\u003eRefund deadline: May 20, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eDocumentation\u003c/td\u003e\n\u003ctd\u003eTaken offline; no longer visible to customers. Site will not be renewed.\u003c/td\u003e\n\u003ctd\u003eMay 11, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eBlog\u003c/td\u003e\n\u003ctd\u003eTaken offline; no longer visible to customers. Site will not be renewed.\u003c/td\u003e\n\u003ctd\u003eMay 11, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eQ\u0026amp;A Forum\u003c/td\u003e\n\u003ctd\u003eTaken offline; no longer visible to customers. Site retained for 2 months before permanent removal.\u003c/td\u003e\n\u003ctd\u003eJuly 11, 00:00 UTC\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n\u003ch2 id=\"refund-policy-for-paid-customers\"\u003eRefund Policy for Paid Customers\u003c/h2\u003e\n\u003cp\u003eIf you are an existing paid customer, please note the following:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eYou are entitled to a refund based on the remaining unused service period.\u003c/li\u003e\n\u003cli\u003eTo request a refund, please fill out our Refund Information Collection Form (\u003ca href=\"https://forms.gle/GDXsH9AUzqZSTY8NA\"\u003ehttps://forms.gle/GDXsH9AUzqZSTY8NA\u003c/a\u003e) before the deadline.\u003c/li\u003e\n\u003cli\u003eRefund deadline: May 20, 2026, 00:00 UTC.\u003c/li\u003e\n\u003cli\u003eRequests submitted after the deadline will not be eligible for a refund. No exceptions will be made.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"what-you-need-to-do\"\u003eWhat You Need to Do\u003c/h2\u003e\n\u003cul\u003e\n\u003cli\u003eExport or back up any data you wish to retain before May 11, 2026.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"contact-us\"\u003eContact Us\u003c/h2\u003e\n\u003cp\u003eIf you have any questions or require further assistance, please do not hesitate to reach out to our support team:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eEmail: \u003ca href=\"mailto:support@run.claw.cloud\"\u003esupport@run.claw.cloud\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eWe understand this may be an inconvenience and sincerely apologize for any disruption. We are committed to making this transition as smooth as possible for you.\u003c/p\u003e\n\u003cp\u003eSincerely,\u003c/p\u003e\n\u003cp\u003eClawCloud Run\u003c/p\u003e","answerCount":10,"upvoteCount":0,"dateCreated":"2026-04-23T03:05:20Z","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/claw_cloud_run","@type":"Person","name":"ClawCloud Run"},"suggestedAnswer":[{"@type":"Answer","text":"\u003cp\u003eHow can I back up my data if the service has stopped? I can\u0026#39;t even access the console.\u003c/p\u003e","dateCreated":"2026-04-24T02:42:55Z","upvoteCount":2,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003278","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/xujw3","@type":"Person","name":""}},{"@type":"Answer","text":"\u003cp\u003eThere is no contractual spirit at all, stop the service Why not refund the annual subscription fee?\u003c/p\u003e","dateCreated":"2026-04-24T08:57:48Z","upvoteCount":2,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003284","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/gundamwing01","@type":"Person","name":""}},{"@type":"Answer","text":"\u003cp\u003eMy refund application and why there is no news at all for more than half a month.\u003c/p\u003e","dateCreated":"2026-05-07T07:45:24Z","upvoteCount":2,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003306","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/tomjiu","@type":"Person","name":"MOC"}},{"@type":"Answer","text":"\u003cp\u003eWhy can\u0026#39;t I access the app anymore? I still have important data that hasn\u0026#39;t been backed up yet\u003c/p\u003e","dateCreated":"2026-04-23T16:02:18Z","upvoteCount":1,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003274","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/waterflowercn","@type":"Person","name":""}},{"@type":"Answer","text":"\u003cp\u003eNice, after the Alibaba Cloud set, another wave of Sao operation was conducted to prove Ali\u0026#39;s credibility.\u003c/p\u003e","dateCreated":"2026-04-23T23:21:01Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003276","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/ddns6","@type":"Person","name":""}},{"@type":"Answer","text":"\u003cp\u003e活见鬼 (为什么最少6个字符)\u003c/p\u003e","dateCreated":"2026-04-24T01:24:48Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003277","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/bml3i","@type":"Person","name":"Leo Bi"}},{"@type":"Answer","text":"\u003cp\u003eI can\u0026#39;t log into the website, and I can\u0026#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?\u003c/p\u003e","dateCreated":"2026-05-11T09:07:17Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003312","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/white-simons","@type":"Person","name":"white simons"}},{"@type":"Answer","text":"\u003cp\u003eI can\u0026#39;t log into the website, and I can\u0026#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?\u003c/p\u003e","dateCreated":"2026-05-11T09:07:54Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003313","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/deep-win","@type":"Person","name":"Deep Win"}},{"@type":"Answer","text":"\u003cp\u003eI just saw your message. The data migration hasn\u0026#39;t been completed yet, and the server is currently down.\u003c/p\u003e","dateCreated":"2026-05-12T02:01:24Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003342","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/myjeremypeng","@type":"Person","name":""}},{"@type":"Answer","text":"\u003cp\u003eI can\u0026#39;t log into the website, and I can\u0026#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?\u003c/p\u003e","dateCreated":"2026-05-12T12:15:31Z","upvoteCount":0,"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261/10020000000003369","author":{"url":"https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/users/xyzxyzxyzxyzxyzxyz110","@type":"Person","name":""}}]}} </script>
+
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" name="twitter:title" content="IMPORTANT: ClawCloud Run Service Discontinuation &amp; Refund Notice - ClawCloud Run Question"/>
+    <meta property="og:site_name" content="ClawCloud Run Question"/>
+    <meta property="og:url" content="https://web.archive.org/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261"/>
+    <meta property="og:description" content="Dear Customers, After careful consideration, we have made the difficult decision to discontinue our product and related services. We sincerely appreciate your trust and support throughout our journey together. This notice provides the full ..."/>
+    <meta property="og:image" itemprop="image primaryImageOfPage" content="https://web.archive.org/web/20260513002924im_/https://question.run.claw.cloud/uploads/branding/5qrgZqUeCKJ.ico"/>
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:domain" content="https://question.run.claw.cloud"/>
+    <meta name="twitter:description" content="Dear Customers, After careful consideration, we have made the difficult decision to discontinue our product and related services. We sincerely appreciate your trust and support throughout our journey together. This notice provides the full ..."/>
+    <meta name="twitter:image" content="https://web.archive.org/web/20260513002924im_/https://question.run.claw.cloud/uploads/branding/5qrgZqUeCKJ.ico"/>
+    <meta name="go-template">
+    
+     <!-- Google tag (gtag.js) -->
+<script async src="https://web.archive.org/web/20260513002924js_/https://www.googletagmanager.com/gtag/js?id=G-VGVZ0N0QGD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VGVZ0N0QGD');
+</script> 
+    
+  </head>
+
+  <body>
+    
+    
+    
+    <div id="root">
+
+      <div id="spin-mask">
+        <noscript>
+          <style>
+            #spin-mask {
+              display: none !important;
+            }
+
+            #protect-browser {
+              display: none;
+            }
+          </style>
+        </noscript>
+        <style>
+          @keyframes _doc-spin {
+            to { transform: rotate(360deg) }
+          }
+          #spin-mask {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: white;
+            z-index: 9999;
+          }
+          #spin-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+          }
+          #spin-container .spinner {
+            box-sizing: border-box;
+            display: inline-block;
+            width: 2rem;
+            height: 2rem;
+            vertical-align: -.125em;
+            border: .25rem solid currentColor;
+            border-right-color: transparent;
+            color: rgba(108, 117, 125, .75);
+            border-radius: 50%;
+            animation: 0.75s linear infinite _doc-spin;
+          }
+
+          #protect-browser {
+            padding: 20px;
+            text-align: center;
+          }
+        </style>
+        <div id="spin-container">
+          <div class="spinner"></div>
+        </div>
+        <div id="protect-browser"></div>
+      </div>
+
+      <nav id="header" class="sticky-top theme-dark navbar navbar-expand-xl navbar-light">
+        <div class="w-100 d-flex align-items-center px-3">
+          <button aria-controls="navBarContent" type="button" aria-label="Toggle navigation" class="answer-navBar me-2 navbar-toggler collapsed">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="d-flex justify-content-between align-items-center nav-grow flex-nowrap">
+            
+              <a class="lh-1 me-0 me-sm-5 p-0 navbar-brand" href="/web/20260513002924/https://question.run.claw.cloud/">
+                <img class="logo me-0" src="https://web.archive.org/web/20260513002924im_/https://question.run.claw.cloud/uploads/branding/5qpu7i9veiJ.png" alt="ClawCloud Run Question">
+              </a>
+            
+          </div>
+          <div class="d-none d-xl-block flex-grow-1 me-auto">
+            <div class="d-none d-xl-block ps-0 col-lg-8">
+              <form action="/web/20260513002924/https://question.run.claw.cloud/search" class="w-100 maxw-400">
+                <input placeholder="Search" name="q" type="search" class="placeholder-search form-control" value="">
+              </form>
+            </div>
+            
+            <div class="d-none d-xl-flex justify-content-start justify-content-sm-end col-lg-4">
+              
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="position-relative page-wrap d-flex flex-column flex-fill">
+        <div class="d-flex">
+          <div class="position-sticky px-3 border-end pt-4 d-none d-xl-block" id="pcSideNav">
+            
+<div class="flex-column nav nav-pills">
+  <a class="nav-link active" href="/web/20260513002924/https://question.run.claw.cloud/questions">
+    <i class="br bi-question-circle-fill me-2"></i>
+    <span>Questions</span>
+  </a>
+  <a href="/web/20260513002924/https://question.run.claw.cloud/tags" data-rr-ui-event-key="/tags" class="nav-link">
+    <i class="br bi-tags-fill me-2"></i>
+    <span>Tags</span>
+  </a>
+  <a class="nav-link" href="/web/20260513002924/https://question.run.claw.cloud/users">
+    <i class="br bi-people-fill me-2"></i>
+    <span>Users</span>
+  </a>
+  <a class="nav-link" href="/web/20260513002924/https://question.run.claw.cloud/badges">
+    <i class="br bi-people-fill me-2"></i>
+    <span>Badges</span>
+  </a>
+</div>
+
+          </div>
+          <div class="flex-fill w-100 overflow-x-hidden">
+            
+<div class="d-flex justify-content-center px-0 px-md-4">
+  <div class="answer-container">
+    <div class="questionDetailPage pt-4 mb-5 row">
+      <div class="page-main flex-auto col">
+        <div>
+          <h1 class="h3 mb-3 text-wrap text-break">
+            
+            <a class="link-dark" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003261">IMPORTANT: ClawCloud Run Service Discontinuation &amp; Refund Notice</a>
+            
+          </h1>
+          <div class="d-flex flex-wrap align-items-center small mb-4 text-secondary border-bottom pb-3">
+            <div class="d-flex align-items-center  text-secondary me-3">
+              <a class="d-flex align-items-center" href="/web/20260513002924/https://question.run.claw.cloud/users/claw_cloud_run">
+                <img src="https://web.archive.org/web/20260513002924im_/https://question.run.claw.cloud/uploads/avatar/5rvzqFcwChh.png" width="24px" height="24px" class="rounded me-1" alt=""/>
+                <span class="me-1 name-ellipsis" style="max-width: 300px;">ClawCloud Run</span>
+              </a>
+              <span class="fw-bold" title="Reputation">446</span>
+            </div>
+            <time class="me-3 link-secondary" datetime="2026-04-23T03:05:20.000Z" title="Apr 23, 2026 at 03:05">Created Apr 23
+            </time>
+            
+            <div class="me-3">Viewed 36660</div>
+            <button type="button" class="p-0 btn-no-border btn btn-link btn-sm">Follow</button>
+          </div>
+
+          <div class="img-viewer">
+            <article class="fmt text-break text-wrap last-p mt-4">
+              <p>Dear Customers,</p>
+<p>After careful consideration, we have made the difficult decision to discontinue our product and related services. We sincerely appreciate your trust and support throughout our journey together. This notice provides the full timeline and details of the transition to help you plan accordingly.</p>
+<h2 id="discontinuation-schedule">Discontinuation Schedule</h2>
+<p>The following table outlines the timeline for each service module:</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Action</th>
+<th>Effective Date (UTC)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Console</td>
+<td>New customer sign-ups and purchases suspended.</td>
+<td>April 23, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Official Website</td>
+<td>Taken offline; no longer visible to customers.</td>
+<td>May 11, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Console</td>
+<td>Existing free-tier customers: all services discontinued.</td>
+<td>May 11, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Console</td>
+<td>Existing paid customers: eligible for a pro-rated refund based on remaining service period. Submit a refund request via the provided form.</td>
+<td>Refund deadline: May 20, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Documentation</td>
+<td>Taken offline; no longer visible to customers. Site will not be renewed.</td>
+<td>May 11, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td>Taken offline; no longer visible to customers. Site will not be renewed.</td>
+<td>May 11, 00:00 UTC</td>
+</tr>
+<tr>
+<td>Q&amp;A Forum</td>
+<td>Taken offline; no longer visible to customers. Site retained for 2 months before permanent removal.</td>
+<td>July 11, 00:00 UTC</td>
+</tr>
+</tbody>
+</table>
+<h2 id="refund-policy-for-paid-customers">Refund Policy for Paid Customers</h2>
+<p>If you are an existing paid customer, please note the following:</p>
+<ul>
+<li>You are entitled to a refund based on the remaining unused service period.</li>
+<li>To request a refund, please fill out our Refund Information Collection Form (<a rel="nofollow" href="https://web.archive.org/web/20260513002924/https://forms.gle/GDXsH9AUzqZSTY8NA">https://forms.gle/GDXsH9AUzqZSTY8NA</a>) before the deadline.</li>
+<li>Refund deadline: May 20, 2026, 00:00 UTC.</li>
+<li>Requests submitted after the deadline will not be eligible for a refund. No exceptions will be made.</li>
+</ul>
+<h2 id="what-you-need-to-do">What You Need to Do</h2>
+<ul>
+<li>Export or back up any data you wish to retain before May 11, 2026.</li>
+</ul>
+<h2 id="contact-us">Contact Us</h2>
+<p>If you have any questions or require further assistance, please do not hesitate to reach out to our support team:</p>
+<ul>
+<li>Email: <a rel="nofollow" href="/web/20260513002924/https://question.run.claw.cloud/cdn-cgi/l/email-protection#83f0f6f3f3ecf1f7c3f1f6edade0efe2f4ade0efecf6e7"><span class="__cf_email__" data-cfemail="b0c3c5c0c0dfc2c4f0c2c5de9ed3dcd1c79ed3dcdfc5d4">[email&#160;protected]</span></a></li>
+</ul>
+<p>We understand this may be an inconvenience and sincerely apologize for any disruption. We are committed to making this transition as smooth as possible for you.</p>
+<p>Sincerely,</p>
+<p>ClawCloud Run</p>
+            </article>
+          </div>
+
+          <div class="m-n1">
+            
+            <a href="/web/20260513002924/https://question.run.claw.cloud/tags/support" class="badge-tag rounded-1   m-1">
+              <span class="">support</span>
+            </a>
+            
+          </div>
+
+          <div class="mt-4">
+            <div role="group" class="btn-group">
+              <button type="button" class="btn btn-outline-secondary">
+                <i class="br bi-hand-thumbs-up-fill"></i></button>
+              <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                0
+              </button>
+              <button type="button" class="btn btn-outline-secondary">
+                <i class="br bi-hand-thumbs-down-fill"></i>
+              </button>
+            </div>
+            <button type="button" class="btn btn-outline-secondary ms-3">
+              <i class="br bi-bookmark-fill"></i><span style="padding-left: 10px">0</span>
+            </button>
+          </div>
+
+          <div class="mt-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center"><div class="d-flex flex-wrap"><button type="button" class="rounded-pill me-2 link-secondary btn-reaction btn btn-light btn-sm"><i class="br bi-chat-text-fill"></i><span class="ms-1">Add comment</span></button><button type="button" aria-label="add or remove reactions" aria-haspopup="true" class="smile-btn rounded-pill link-secondary btn-reaction btn btn-light btn-sm"><i class="br bi-emoji-smile-fill"></i><span class="ms-1">+</span></button></div><div class="md-show align-items-center"><div class="dropdown"><a class="no-toggle pointer d-flex link-secondary small dropdown-toggle" id="dropdown-share" aria-expanded="false" style="line-height: 23px;">Share</a></div></div><div class="md-hide"></div></div>
+
+            <div class="comments-wrap">
+              
+
+<div class="border-bottom py-2 comment-item border-top">
+  <div class="d-block">
+    <div class="fmt small">
+      <p>I payed 92.77 USD for a pro annual subscription.  My total usage cost is 36.62 USD.   The amount request in the google form that is requested to be input according to the form is the &#34;Recharged Available&#34;. I never had to recharge ion any month, so this amount is 0.  Why you are not counting the amount that is payed in advance but will never be used in my case 92.77 - 36.62 =  56.15  USD.<br>
+Is this a clever marketing trick?  No that i found out the trick I can&#39;t go back to the Form and edit it.  Are you kidding?</p>
+    </div>
+  </div>
+  <div class="d-flex justify-content-between small">
+    <div class="d-flex align-items-center link-secondary">
+      <a href="/web/20260513002924/https://question.run.claw.cloud/users/moezb">Moez Bouselmi</a><span class="mx-1">•</span>
+      <time class="me-3" datetime="2026-04-26T00:26:33.000Z" title="Apr 26, 2026 at 00:26">Apr 26
+      </time>
+      <button type="button" class="me-3 btn-no-border p-0 link-secondary btn btn-link btn-sm">
+        <i class="br bi-hand-thumbs-up-fill"></i>
+        
+      </button>
+      <button type="button" class="link-secondary m-0 p-0 btn-no-border btn btn-link btn-sm">
+        Reply
+      </button>
+    </div>
+
+    <div class="d-block d-md-none dropdown">
+      <div class="no-toggle dropdown-toggle" id="dropdown-comment" aria-expanded="false" variant="success">
+        <i class="br bi-three-dots text-secondary"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="border-bottom py-2 comment-item border-top">
+  <div class="d-block">
+    <div class="fmt small">
+      <p>The form requires filling in two types of refunds:</p>
+<ol>
+<li>Subscription Refund</li>
+<li>Separate Top-Up Refund (minimum $5)<br>
+These two types will be refunded separately. If you have never topped up your balance separately, please select &#34;No&#34; for &#34;Do you have any unused account balance?&#34;</li>
+</ol>
+    </div>
+  </div>
+  <div class="d-flex justify-content-between small">
+    <div class="d-flex align-items-center link-secondary">
+      <a href="/web/20260513002924/https://question.run.claw.cloud/users/claw_cloud_run">ClawCloud Run</a><span class="mx-1">•</span>
+      <time class="me-3" datetime="2026-04-28T12:21:10.000Z" title="Apr 28, 2026 at 12:21">Apr 28
+      </time>
+      <button type="button" class="me-3 btn-no-border p-0 link-secondary btn btn-link btn-sm">
+        <i class="br bi-hand-thumbs-up-fill"></i>
+        
+      </button>
+      <button type="button" class="link-secondary m-0 p-0 btn-no-border btn btn-link btn-sm">
+        Reply
+      </button>
+    </div>
+
+    <div class="d-block d-md-none dropdown">
+      <div class="no-toggle dropdown-toggle" id="dropdown-comment" aria-expanded="false" variant="success">
+        <i class="br bi-three-dots text-secondary"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+            </div>
+          </div>
+
+        </div>
+        <div class="d-flex align-items-center justify-content-between mt-5 mb-3" id="answerHeader">
+          <h5 class="mb-0">10 Answers</h5>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>How can I back up my data if the service has stopped? I can&#39;t even access the console.</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  2
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003278/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/xujw3"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/183608383?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/183608383?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/xujw3"></a><span class="fw-bold" title="Reputation">21</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003278/timeline">
+                    <time class="link-secondary" datetime="2026-04-24T02:42:55.000Z" title="Apr 24, 2026 at 02:42">answered Apr 24
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>There is no contractual spirit at all, stop the service Why not refund the annual subscription fee?</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  2
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003284/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/gundamwing01"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/22724517?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/22724517?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/gundamwing01"></a><span class="fw-bold" title="Reputation">33</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003284/timeline">
+                    <time class="link-secondary" datetime="2026-04-24T08:57:48.000Z" title="Apr 24, 2026 at 08:57">answered Apr 24
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>My refund application and why there is no news at all for more than half a month.</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  2
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003306/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/tomjiu"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/82715738?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/82715738?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/tomjiu">MOC</a><span class="fw-bold" title="Reputation">21</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003306/timeline">
+                    <time class="link-secondary" datetime="2026-05-07T07:45:24.000Z" title="May 7, 2026 at 07:45">answered May 7
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>Why can&#39;t I access the app anymore? I still have important data that hasn&#39;t been backed up yet</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  1
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003274/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/waterflowercn"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/215722016?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/215722016?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/waterflowercn"></a><span class="fw-bold" title="Reputation">11</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003274/timeline">
+                    <time class="link-secondary" datetime="2026-04-23T16:02:18.000Z" title="Apr 23, 2026 at 16:02">answered Apr 23
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>Nice, after the Alibaba Cloud set, another wave of Sao operation was conducted to prove Ali&#39;s credibility.</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003276/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/ddns6"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/100478073?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/100478073?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/ddns6"></a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003276/timeline">
+                    <time class="link-secondary" datetime="2026-04-23T23:21:01.000Z" title="Apr 23, 2026 at 23:21">answered Apr 23
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>活见鬼 (为什么最少6个字符)</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003277/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/bml3i"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/806771?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/806771?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/bml3i">Leo Bi</a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003277/timeline">
+                    <time class="link-secondary" datetime="2026-04-24T01:24:48.000Z" title="Apr 24, 2026 at 01:24">answered Apr 24
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>I can&#39;t log into the website, and I can&#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003312/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/white-simons"><img src="https://web.archive.org/web/20260513002924im_/https://lh3.googleusercontent.com/a/ACg8ocKIt69-hf0hfPZbb9nhlzN76L8F-fMWLSqdr8Kp9musn6Q8ug=s96-c" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://lh3.googleusercontent.com/a/ACg8ocKIt69-hf0hfPZbb9nhlzN76L8F-fMWLSqdr8Kp9musn6Q8ug=s96-c" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/white-simons">white simons</a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003312/timeline">
+                    <time class="link-secondary" datetime="2026-05-11T09:07:17.000Z" title="May 11, 2026 at 09:07">answered May 11
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>I can&#39;t log into the website, and I can&#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003313/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/deep-win"><img src="https://web.archive.org/web/20260513002924im_/https://lh3.googleusercontent.com/a/ACg8ocLHJYBwLr_rE88cXBfQQ9JAPfZ6UKSewRw2Ze8CI1Evxfocow=s96-c" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://lh3.googleusercontent.com/a/ACg8ocLHJYBwLr_rE88cXBfQQ9JAPfZ6UKSewRw2Ze8CI1Evxfocow=s96-c" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/deep-win">Deep Win</a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003313/timeline">
+                    <time class="link-secondary" datetime="2026-05-11T09:07:54.000Z" title="May 11, 2026 at 09:07">answered May 11
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>I just saw your message. The data migration hasn&#39;t been completed yet, and the server is currently down.</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003342/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/myjeremypeng"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/208734431?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/208734431?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/myjeremypeng"></a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003342/timeline">
+                    <time class="link-secondary" datetime="2026-05-12T02:01:24.000Z" title="May 12, 2026 at 02:01">answered 22h ago
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+        <div class="answer-item py-4">
+          <article class="fmt">
+            <p>I can&#39;t log into the website, and I can&#39;t retrieve my ID because I only provided my email address. Can I get a refund for the annual membership?</p>
+          </article>
+          <div class="d-flex align-items-center mt-4">
+            <div class="">
+              <div role="group" class="btn-group">
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-up-fill"></i></button>
+                <button type="button" disabled="" class="btn btn-outline-dark text-body">
+                  0
+                </button>
+                <button type="button" class="btn btn-outline-secondary">
+                  <i class="br bi-hand-thumbs-down-fill"></i>
+                </button>
+              </div>
+            </div>
+            
+          </div>
+          <div class="mt-4 mb-3 row">
+            <div class="mb-3 mb-md-0 col">
+              <div class="d-flex align-items-center">
+
+              </div>
+            </div>
+            <div class="mb-3 mb-md-0 col-lg-3">
+              <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003369/timeline">
+                <time class="link-secondary small" datetime="1970-01-01T00:00:00.000Z" title="Jan 1, 1970 at 00:00">
+                  edited Jan 1, 1970
+                </time>
+              </a>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex">
+                <a href="/web/20260513002924/https://question.run.claw.cloud/users/xyzxyzxyzxyzxyzxyz110"><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/193571260?v=4" width="40px" height="40px" class="rounded me-2 d-none d-md-block" alt=""/><img src="https://web.archive.org/web/20260513002924im_/https://avatars.githubusercontent.com/u/193571260?v=4" width="24px" height="24px" class="rounded me-2 d-block d-md-none" alt=""/></a>
+                <div class="small text-secondary d-flex flex-row flex-md-column align-items-center align-items-md-start">
+                  <div class="me-1 me-md-0">
+                    <a class="me-1 text-break" href="/web/20260513002924/https://question.run.claw.cloud/users/xyzxyzxyzxyzxyzxyz110"></a><span class="fw-bold" title="Reputation">1</span>
+                  </div>
+                  <a href="/web/20260513002924/https://question.run.claw.cloud/posts/10010000000003261/10020000000003369/timeline">
+                    <time class="link-secondary" datetime="2026-05-12T12:15:31.000Z" title="May 12, 2026 at 12:15">answered 12h ago
+                    </time>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comments-wrap">
+            
+
+
+          </div>
+        </div>
+        
+      </div>
+      <div class="page-right-side mt-4 mt-xl-0 col">
+        
+<div class="card">
+  <div class="card-header">Related</div>
+  <div class="list-group list-group-flush">
+    
+    
+    <a class="list-group-item list-group-item-action" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003310">
+      
+      <div class="link-dark">https://ap-southeast-1.run.claw.cloud/ Error Code 521</div>
+      
+      <div class="mt-1 small me-2 link-secondary">
+        <i class="br bi-chat-square-text-fill me-1"></i>
+        <span>11 answers</span>
+      </div>
+      
+    </a>
+    
+    
+    <a class="list-group-item list-group-item-action" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003366">
+      
+      <div class="link-dark">Can anyone check my profile and see the image by doing right click check image in new tab??</div>
+      
+    </a>
+    
+    
+    <a class="list-group-item list-group-item-action" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003337">
+      
+      <div class="link-dark">Unable to retrieve ClawCloud Run Account ID for refund form</div>
+      
+      <div class="mt-1 small me-2 link-secondary">
+        <i class="br bi-chat-square-text-fill me-1"></i>
+        <span>1 answers</span>
+      </div>
+      
+    </a>
+    
+    
+    <a class="list-group-item list-group-item-action" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003308">
+      
+      <div class="link-dark">Urgent: Account Locked (Error 40001) &amp; Billing Page 500 Error</div>
+      
+    </a>
+    
+    
+    <a class="list-group-item list-group-item-action" href="/web/20260513002924/https://question.run.claw.cloud/questions/10010000000003296">
+      
+      <div class="link-dark">GitHub Developer Credit Not Activated - Account Balance 0.00</div>
+      
+      <div class="mt-1 small me-2 link-secondary">
+        <i class="br bi-chat-square-text-fill me-1"></i>
+        <span>1 answers</span>
+      </div>
+      
+    </a>
+    
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+        <footer class="py-3 bg-light w-100">
+          <p class="text-center mb-0 small">
+            <a class="me-3" href="/web/20260513002924/https://question.run.claw.cloud/tos" data-discover="true">
+              Terms of service
+            </a>
+            <a href="/web/20260513002924/https://question.run.claw.cloud/privacy" data-discover="true">
+              Privacy policy
+            </a>
+          </p>
+          <p class="text-center mb-0 small text-secondary">
+            Powered by <a href="https://web.archive.org/web/20260513002924/https://answer.apache.org/" target="_blank"> Answer </a>- the open-source software that powers Q&A; communities.<br/>Made with love © 2026 ClawCloud Run Question.
+          </p>
+        </footer>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script data-cfasync="false" src="/web/20260513002924js_/https://question.run.claw.cloud/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://web.archive.org/web/20260513002924js_/https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;f4c717a4bcfa45c099fccb7594172235&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
 </body>
-
 </html>
+
 <!--
-     FILE ARCHIVED ON 11:59:50 Aug 16, 2026 AND RETRIEVED FROM THE
-     INTERNET ARCHIVE ON 12:49:04 Dec 07, 2026.
+     FILE ARCHIVED ON 00:29:24 May 13, 2026 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:53:49 Dec 07, 2026.
      JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
 
      ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
@@ -73,13 +1026,13 @@
 -->
 <!--
 playback timings (ms):
-  captures_list: 0.463
-  exclusion.robots: 0.032
-  exclusion.robots.policy: 0.02
+  captures_list: 0.685
+  exclusion.robots: 0.059
+  exclusion.robots.policy: 0.043
   esindex: 0.009
-  cdx.remote: 142.435
-  LoadShardBlock: 670.487 (3)
-  PetaboxLoader3.datanode: 442.246 (4)
-  PetaboxLoader3.resolve: 360.211 (2)
-  load_resource: 339.013
+  cdx.remote: 109.845
+  LoadShardBlock: 317.575 (3)
+  PetaboxLoader3.datanode: 290.827 (4)
+  load_resource: 212.635
+  PetaboxLoader3.resolve: 68.188
 -->
