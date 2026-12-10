@@ -1,11 +1,12 @@
 name: ghrelay-node
 
 # 零成本临时出口节点 (Actions 6h 会话)
-# 用法: 网页 Actions 页手动 Run workflow -> 本地 python node_extract.py
+# 主隧道: bore.pub 纯 TCP (免注册免 token); 兜底: cloudflared 快速隧道; ngrok 见文末注释
+# 用法: 网页 Actions 页手动 Run workflow -> 本地 python node_extract.py -> python test_ws.py
 # 风险: 见 REMOTE-EXIT-部署.md (GitHub 条款: Actions 仅限开发测试用途, 违规有封号风险)
 on:
   workflow_dispatch:
-  # 若需自动续期(5h 一次), 取消下面两行注释; 注意公开仓库分钟数无限/私有 2000min/月
+  # 若需自动续期(5h 一次), 取消下面两行注释; 公开仓库分钟数无限/私有 2000min/月
   # schedule:
   #   - cron: '0 */5 * * *'
 
@@ -18,10 +19,12 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Install xray and cloudflared
+      - name: Install xray bore cloudflared
         run: |
           curl -sL -o xray.zip https://github.com/XTLS/Xray-core/releases/download/v1.8.24/Xray-linux-64.zip
           unzip -q xray.zip -d xray
+          curl -sL -o bore.tar.gz https://github.com/ekzhang/bore/releases/download/v0.6.0/bore-v0.6.0-x86_64-unknown-linux-musl.tar.gz
+          tar xzf bore.tar.gz && chmod +x bore
           curl -sL -o cf https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
           chmod +x xray/xray cf
       - name: Generate random uuid and path
@@ -41,23 +44,69 @@ jobs:
           EOF
           echo "UUID=$UUID" >> "$GITHUB_ENV"
           echo "WPATH=$WPATH" >> "$GITHUB_ENV"
-      - name: Start node and publish node.json
+      - name: Start node with bore tunnel and watchdog
         run: |
           ./xray/xray run -c cfg.json > xray.log 2>&1 &
+          XRAY_PID=$!
           sleep 2
-          ./cf tunnel --url http://localhost:8080 --no-autoupdate > cf.log 2>&1 &
-          URL=""
+          # 主隧道: bore.pub 纯 TCP (免注册免 token, 稳定性优于 trycloudflare)
+          ./bore local 8080 --to bore.pub --port 0 > bore.log 2>&1 &
+          BORE_PID=$!
+          EP=""
           for i in $(seq 1 40); do
-            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' cf.log | head -1)
-            [ -n "$URL" ] && break
+            EP=$(grep -oE 'bore\.pub:[0-9]+' bore.log | head -1)
+            [ -n "$EP" ] && break
             sleep 3
           done
-          echo "NODE_URL=$URL"
-          if [ -z "$URL" ]; then echo "tunnel failed, cf.log:"; cat cf.log; exit 1; fi
-          HOST=$(echo "$URL" | sed 's|^https://||')
-          jq -n --arg w "wss://$HOST" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
-          cat node.json
-          git config user.name "actions[bot]"
-          git config user.email "actions[bot]@users.noreply.github.com"
-          git add node.json && git commit -m "node.json update" && git push || echo "git push skipped (node.json 未提交, 用 --watch 抓运行日志)"
-          for i in $(seq 1 330); do sleep 60; done
+          if [ -z "$EP" ]; then
+            echo "bore failed, fallback to cloudflared"
+            kill $BORE_PID 2>/dev/null || true
+            ./cf tunnel --url http://localhost:8080 --no-autoupdate > cf.log 2>&1 &
+            URL=""
+            for i in $(seq 1 40); do
+              URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' cf.log | head -1)
+              [ -n "$URL" ] && break
+              sleep 3
+            done
+            if [ -z "$URL" ]; then echo "both tunnels failed"; cat cf.log; exit 1; fi
+            HOST=$(echo "$URL" | sed 's|^https://||')
+            WSURL="wss://$HOST"
+          else
+            WSURL="ws://$EP"
+          fi
+          echo "NODE_URL=$WSURL"
+          publish() {
+            jq -n --arg w "$WSURL" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
+            cat node.json
+            git add node.json && git commit -m "node.json update" && git push || echo "git push skipped"
+          }
+          publish
+          # 看门狗: 每 30s 检查; xray 死则重启; bore 死则重启并重新提取端口重新发布
+          for i in $(seq 1 660); do
+            sleep 30
+            if ! kill -0 "$XRAY_PID" 2>/dev/null; then
+              ./xray/xray run -c cfg.json >> xray.log 2>&1 &
+              XRAY_PID=$!
+              echo "xray restarted at $(date -u +%H:%M:%SZ)"
+            fi
+            if [ -n "$EP" ] && ! kill -0 "$BORE_PID" 2>/dev/null; then
+              ./bore local 8080 --to bore.pub --port 0 > bore.log 2>&1 &
+              BORE_PID=$!
+              EP=""
+              for j in $(seq 1 20); do
+                EP=$(grep -oE 'bore\.pub:[0-9]+' bore.log | head -1)
+                [ -n "$EP" ] && break
+                sleep 3
+              done
+              if [ -n "$EP" ]; then
+                WSURL="ws://$EP"
+                echo "bore restarted -> $EP"
+                publish
+              fi
+            fi
+          done
+      # ngrok 备用 (需先注册 ngrok 并在仓库 Secrets 配 NGROK_AUTHTOKEN):
+      #   curl -sL -o ngrok.tgz https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-v3-stable-linux-amd64.tgz
+      #   tar xzf ngrok.tgz && ./ngrok config add-authtoken "$NGROK_AUTHTOKEN"
+      #   ./ngrok tcp 8080 --region ap > ngrok.log 2>&1 &
+      #   端点: grep -oE 'tcp://[0-9a-z.-]+\.ngrok\.io:[0-9]+' ngrok.log -> ws://HOST:PORT
