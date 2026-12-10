@@ -1,4 +1,5 @@
 name: ghrelay-node
+
 # 零成本临时出口节点 (Actions 6h 会话)
 # 用法: 网页 Actions 页手动 Run workflow -> 本地 python node_extract.py
 # 风险: 见 REMOTE-EXIT-部署.md (GitHub 条款: Actions 仅限开发测试用途, 违规有封号风险)
@@ -7,8 +8,10 @@ on:
   # 若需自动续期(5h 一次), 取消下面两行注释; 注意公开仓库分钟数无限/私有 2000min/月
   # schedule:
   #   - cron: '0 */5 * * *'
+
 permissions:
   contents: write
+
 jobs:
   node:
     runs-on: ubuntu-latest
@@ -51,7 +54,8 @@ jobs:
           done
           echo "NODE_URL=$URL"
           if [ -z "$URL" ]; then echo "tunnel failed, cf.log:"; cat cf.log; exit 1; fi
-          jq -n --arg w "wss://$URL" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
+          HOST=$(echo "$URL" | sed 's|^https://||')
+          jq -n --arg w "wss://$HOST" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
           cat node.json
           git config user.name "actions[bot]"
           git config user.email "actions[bot]@users.noreply.github.com"
