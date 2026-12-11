@@ -1,6 +1,6 @@
 {
-  "netrun_ws_url": "wss://https://food-hunt-bloom-dialog.trycloudflare.com",
-  "netrun_uuid": "0596e0ab-3897-499a-b93b-e50eefa3b8e6",
-  "netrun_ws_path": "/mb5j11",
-  "created": "2026-12-10T13:24:49Z"
+  "netrun_ws_url": "ws://bore.pub:7835",
+  "netrun_uuid": "fc22eb89-4b8a-4e79-a119-e20eef69125c",
+  "netrun_ws_path": "/3ggj1h0n",
+  "created": "2026-12-11T12:31:37Z"
 }
