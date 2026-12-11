@@ -76,6 +76,8 @@ jobs:
           fi
           echo "NODE_URL=$WSURL"
           publish() {
+            git config --global user.name "github-actions[bot]"
+            git config --global user.email "github-actions[bot]@users.noreply.github.com"
             jq -n --arg w "$WSURL" --arg u "$UUID" --arg p "$WPATH" '{netrun_ws_url:$w, netrun_uuid:$u, netrun_ws_path:$p, created: now|strftime("%Y-%m-%dT%H:%M:%SZ")}' > node.json
             cat node.json
             git add node.json && git commit -m "node.json update" && git push || echo "git push skipped"
