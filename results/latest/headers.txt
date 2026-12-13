@@ -1,27 +1,58 @@
+HTTP/2 301 
+date: Sun, 13 Dec 2026 12:59:20 GMT
+server: mw-web.codfw.main-8647466c85-k8wr2
+x-content-type-options: nosniff
+cache-control: s-maxage=1200, must-revalidate, max-age=0
+last-modified: Sun, 13 Dec 2026 12:59:20 GMT
+location: https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5
+content-length: 0
+content-type: text/html; charset=UTF-8
+age: 1085
+vary: Accept-Encoding,X-Forwarded-Proto,Cookie,Accept-Language,Authorization
+x-cache: cp4045 miss, cp4045 hit/2
+x-cache-status: hit-front
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+set-cookie: WMF-Last-Access=13-Dec-2026;Path=/;HttpOnly;secure;Expires=Thu, 14 Jan 2027 12:00:00 GMT
+set-cookie: WMF-Last-Access-Global=13-Dec-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Thu, 14 Jan 2027 12:00:00 GMT
+x-client-ip: 48.202.59.64
+set-cookie: GeoIP=US:WA::47.61:-122.33:v4; Path=/; secure; Domain=.wikipedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=fXmSjMSTvXqLLnJnRGjiRAQ1AAAAAFvdVjHoAeFVX3n4-zU2jrZuHN-IcOCMfHqe;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Mon, 13 Dec 2027 00:00:00 GMT
+x-request-id: 08e4517e-d9f0-4216-87d9-d34239cde8ca
+x-analytics: 
+server-timing: cache;desc="hit-front", host;desc="cp4045",co_id;desc="00957593B9188807E31E1A2ACDF2BE19024D814B"
+
 HTTP/2 200 
-date: Sun, 13 Dec 2026 13:11:16 GMT
-content-type: text/html; charset=utf-8
-server: cloudflare
-set-cookie: first_visit_datetime_pc=2026-12-13%2022%3A11%3A16; expires=Tue, 12 Dec 2028 13:11:16 GMT; Max-Age=63072000; path=/; secure
-set-cookie: PHPSESSID=c1d9377e5042780d4793674673125f57; expires=Sun, 13 Dec 2026 14:11:16 GMT; Max-Age=3600; path=/; domain=.pixiv.net; secure; HttpOnly
-set-cookie: cc1=2026-12-13%2022%3A11%3A16; expires=Mon, 14 Dec 2026 13:11:16 GMT; Max-Age=86400; path=/; domain=.pixiv.net; secure; HttpOnly
-set-cookie: PHPSESSID=c1d9377e5042780d4793674673125f57; expires=Sun, 13 Dec 2026 14:11:16 GMT; Max-Age=3600; path=/; domain=.pixiv.net; secure; HttpOnly
-set-cookie: p_ab_id=2; expires=Fri, 12 Dec 2031 13:11:16 GMT; Max-Age=157680000; path=/; domain=.pixiv.net; secure
-set-cookie: p_ab_id_2=2; expires=Fri, 12 Dec 2031 13:11:16 GMT; Max-Age=157680000; path=/; domain=.pixiv.net; secure
-set-cookie: p_ab_d_id=546519778; expires=Fri, 12 Dec 2031 13:11:16 GMT; Max-Age=157680000; path=/; domain=.pixiv.net; secure
-set-cookie: __cf_bm=PKr6PpF6RSnwVfUTHXrLPNIA2DAkQsoGuWI7BpA7LEQ-1797167476.2773983-1.0.1.1-d0NggdoLsGplcfMP1GSG.GKFDO2SH69TCOJLc7zS4EEZdPHdCJCKTumjOWETNTIaw5fHK3_opsA3PrZUmYwnlsfrMepXovvUjSCXHO4T4kvq9gtasbdPeWybkWAatN59pLjkzYra.oP.sDTj3MzOaw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pixiv.net; Expires=Sun, 13 Dec 2026 13:41:16 GMT
-expires: Thu, 19 Nov 1981 08:52:00 GMT
-cache-control: no-store, no-cache, must-revalidate
-cache-control: private, no-cache, max-age=0, must-revalidate
-x-xss-protection: 1; mode=block
-vary: User-Agent, Accept-Encoding
-cross-origin-opener-policy: same-origin
-x-powered-by: Next.js
-x-envoy-upstream-service-time: 26
-strict-transport-security: max-age=31536000
-x-frame-options: SAMEORIGIN
-cf-cache-status: DYNAMIC
-content-encoding: br
-cf-ray: a69536b6bd0589cc-SJC
-alt-svc: h3=":443"; ma=86400
+date: Sun, 13 Dec 2026 12:00:19 GMT
+server: mw-web.codfw.main-8647466c85-rcfqd
+x-content-type-options: nosniff
+content-language: zh
+accept-ch: 
+reporting-endpoints: csp-report-to-endpoint='/w/api.php?action=cspreport&format=json'; csp-report-to-report-only-endpoint='/w/api.php?action=cspreport&format=json&reportonly=1';
+content-security-policy: script-src 'unsafe-eval' blob: 'self' meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org *.jsdelivr.net unpkg.com cdnjs.cloudflare.com raw.githubusercontent.com *.github.com code.jquery.com cdn.mathjax.org use.typekit.net fonts.cdnfonts.com use.fontawesome.com i.ytimg.com rsms.me doi.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* *.google.com *.gstatic.com *.googleapis.com *.translate.yandex.net yastatic.net ya.ru radically.github.io cdn.sammdot.ca cdn.fontshare.com viaf.org publicai-proxy.alaexis.workers.dev iiif.archive.org api.flickr.com live.staticflickr.com api.anthropic.com api.openai.com api.publicai.co catalogo.pusc.it parsifal.urbe.it opac.sbn.it overpass-api.de api.openrouteservice.org archive.org *.openstreetmap.org *.waymarkedtrails.org *.thunderforest.com registry.ipe.wiki analytics.ipe.wiki qlever.dev app.goacoustic.com wikipedia-archive.ourworldindata.org api.inaturalist.org inaturalist-open-data.s3.amazonaws.com validator.w3.org db.onlinewebfonts.com fontlibrary.org 'unsafe-inline' auth.wikimedia.org; default-src 'self' data: blob: upload.wikimedia.org thumb.wikimedia.org https://commons.wikimedia.org meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org *.jsdelivr.net unpkg.com cdnjs.cloudflare.com raw.githubusercontent.com *.github.com code.jquery.com cdn.mathjax.org use.typekit.net fonts.cdnfonts.com use.fontawesome.com i.ytimg.com rsms.me doi.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* *.google.com *.gstatic.com *.googleapis.com *.translate.yandex.net yastatic.net ya.ru radically.github.io cdn.sammdot.ca cdn.fontshare.com viaf.org publicai-proxy.alaexis.workers.dev iiif.archive.org api.flickr.com live.staticflickr.com api.anthropic.com api.openai.com api.publicai.co catalogo.pusc.it parsifal.urbe.it opac.sbn.it overpass-api.de api.openrouteservice.org archive.org *.openstreetmap.org *.waymarkedtrails.org *.thunderforest.com registry.ipe.wiki analytics.ipe.wiki qlever.dev app.goacoustic.com wikipedia-archive.ourworldindata.org api.inaturalist.org inaturalist-open-data.s3.amazonaws.com validator.w3.org db.onlinewebfonts.com fontlibrary.org en.wikibooks.org en.wikinews.org en.wikiquote.org en.wikisource.org en.wikiversity.org en.wikivoyage.org en.wiktionary.org www.mediawiki.org commons.wikimedia.org foundation.wikimedia.org incubator.wikimedia.org species.wikimedia.org wikimania.wikimedia.org www.wikidata.org www.wikifunctions.org auth.wikimedia.org; style-src 'self' data: blob: upload.wikimedia.org thumb.wikimedia.org https://commons.wikimedia.org meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org *.jsdelivr.net unpkg.com cdnjs.cloudflare.com raw.githubusercontent.com *.github.com code.jquery.com cdn.mathjax.org use.typekit.net fonts.cdnfonts.com use.fontawesome.com i.ytimg.com rsms.me doi.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* *.google.com *.gstatic.com *.googleapis.com *.translate.yandex.net yastatic.net ya.ru radically.github.io cdn.sammdot.ca cdn.fontshare.com viaf.org publicai-proxy.alaexis.workers.dev iiif.archive.org api.flickr.com live.staticflickr.com api.anthropic.com api.openai.com api.publicai.co catalogo.pusc.it parsifal.urbe.it opac.sbn.it overpass-api.de api.openrouteservice.org archive.org *.openstreetmap.org *.waymarkedtrails.org *.thunderforest.com registry.ipe.wiki analytics.ipe.wiki qlever.dev app.goacoustic.com wikipedia-archive.ourworldindata.org api.inaturalist.org inaturalist-open-data.s3.amazonaws.com validator.w3.org db.onlinewebfonts.com fontlibrary.org 'unsafe-inline'; object-src 'none'; report-uri /w/api.php?action=cspreport&format=json; report-to csp-report-to-endpoint
+content-security-policy-report-only: script-src 'unsafe-eval' blob: 'self' meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* 'unsafe-inline' auth.wikimedia.org; default-src 'self' data: blob: upload.wikimedia.org thumb.wikimedia.org https://commons.wikimedia.org meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* en.wikibooks.org en.wikinews.org en.wikiquote.org en.wikisource.org en.wikiversity.org en.wikivoyage.org en.wiktionary.org www.mediawiki.org commons.wikimedia.org foundation.wikimedia.org incubator.wikimedia.org species.wikimedia.org wikimania.wikimedia.org www.wikidata.org www.wikifunctions.org auth.wikimedia.org; style-src 'self' data: blob: upload.wikimedia.org thumb.wikimedia.org https://commons.wikimedia.org meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:* 'unsafe-inline'; object-src 'none'; report-uri /w/api.php?action=cspreport&format=json&reportonly=1; report-to csp-report-to-report-only-endpoint; base-uri 'none'; form-action 'self' *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:*; frame-ancestors 'self' *.wikimedia.org *.wikipedia.org *.wikinews.org *.wiktionary.org *.wikibooks.org *.wikiversity.org *.wikisource.org wikisource.org *.wikiquote.org *.wikidata.org *.wikifunctions.org *.wikivoyage.org *.mediawiki.org mediawiki.org wikimedia.org *.wmflabs.org *.wmcloud.org *.toolforge.org wss://*.toolforge.org localhost https://localhost:* http://localhost:* wss://localhost:* ws://localhost:*; script-src-attr 'none'
+last-modified: Sun, 13 Dec 2026 11:33:52 GMT
+content-type: text/html; charset=UTF-8
+content-encoding: gzip
+age: 4627
+accept-ranges: bytes
+x-cache: cp4045 miss, cp4045 hit/17
+x-cache-status: hit-front
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+set-cookie: WMF-Last-Access=13-Dec-2026;Path=/;HttpOnly;secure;Expires=Thu, 14 Jan 2027 12:00:00 GMT
+set-cookie: WMF-Last-Access-Global=13-Dec-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Thu, 14 Jan 2027 12:00:00 GMT
+x-client-ip: 48.202.59.64
+cache-control: private, s-maxage=0, max-age=0, must-revalidate, no-transform
+vary: Accept-Encoding,X-Subdomain,Cookie,Accept-Language,Authorization,User-Agent
+set-cookie: GeoIP=US:WA::47.61:-122.33:v4; Path=/; secure; Domain=.wikipedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=dziIzFwv0L9O1p1fN0LTcQQ1AAAAAFvdbLu6qfGdbRD6cozJFy-df05AQuA3xa7f;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Mon, 13 Dec 2027 00:00:00 GMT
+content-length: 54790
+x-request-id: 87b33236-2184-4393-b78a-2b3a1ac54d68
+x-analytics: 
+server-timing: cache;desc="hit-front", host;desc="cp4045",co_id;desc="1362C793E7F41167A2A44B6F79182180A34DA6F1"
 
